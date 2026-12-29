@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29 20:05 Cairo",
- "count": 37,
+ "generated": "2026-12-29 20:10 Cairo",
+ "count": 38,
  "entries": [
   {
    "date": "2026-12-28",
@@ -260,6 +260,13 @@
    "team": "Helpy / IT (AMMS Holding)",
    "what": "20:00 test criterion corrected. As written - \"linkcheck.checked must equal the rows in directory.json\" - it could never pass: the directory has 177 rows, 155 with a URL, 138 unique URLs. The criterion is now \"every unique URL in the directory has a linkcheck row, from the same build\". Recorded here so the 20:00 FAIL is not read tomorrow as a Waslna defect: it was a monitoring artefact, and the token refusal behind the drift was a deliberate decision, not an accident.",
    "proof": "same commit as this entry, amssh4/amms-feeds"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:10",
+   "team": "Helpy / IT (AMMS Holding)",
+   "what": "20:00 deadline test PASSED on the corrected criterion, signed out, no cache: the eight Click & Pick pages all 200 with content; directory.json and linkcheck.json from one build (2026-12-29 20:05 Cairo), every one of the 138 unique URLs has a linkcheck row, 120 ok / 13 blocked / 5 dead; Waslna row present in the directory and https://waslna-amms.vercel.app 200. The 20:01 FAIL was the monitoring artefact recorded above, not a Waslna defect.",
+   "proof": "feeds commit fdd2c27 plus this commit; live reads 2026-12-29 20:01 and 20:08 Cairo"
   }
  ]
 }

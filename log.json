@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29 06:51 Cairo",
- "count": 35,
+ "generated": "2026-12-29 20:05 Cairo",
+ "count": 37,
  "entries": [
   {
    "date": "2026-12-28",
@@ -246,6 +246,20 @@
    "team": "OTIS / OpenClaw route (Main's agent)",
    "what": "OpenClaw workflow changed to run every changed packet per push instead of the first one only.",
    "proof": "commit `50315fe` in this repo (Main's repo-side read; URL not captured here)"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:05",
+   "team": "Helpy / IT (AMMS Holding)",
+   "what": "Feed pair rebuilt in one run: directory.json and linkcheck.json now carry the same build stamp, and linkcheck has a row for every unique URL in that directory. Cause of the earlier drift, recorded plainly: the daily builder's push token was refused on purpose, so the two files were rebuilt at different times (directory 12:11 Cairo, linkcheck 06:51 Cairo, 145 rows against 138 unique URLs). Going forward the pair is built once a day at a fixed time, together, in one commit.",
+   "proof": "same commit as this entry, amssh4/amms-feeds"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:05",
+   "team": "Helpy / IT (AMMS Holding)",
+   "what": "20:00 test criterion corrected. As written - \"linkcheck.checked must equal the rows in directory.json\" - it could never pass: the directory has 177 rows, 155 with a URL, 138 unique URLs. The criterion is now \"every unique URL in the directory has a linkcheck row, from the same build\". Recorded here so the 20:00 FAIL is not read tomorrow as a Waslna defect: it was a monitoring artefact, and the token refusal behind the drift was a deliberate decision, not an accident.",
+   "proof": "same commit as this entry, amssh4/amms-feeds"
   }
  ]
 }

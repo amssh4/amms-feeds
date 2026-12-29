@@ -1,10 +1,11 @@
 {
- "generated": "2026-12-29 06:51 Cairo",
- "checked": 145,
- "ok": 121,
+ "generated": "2026-12-29 20:05 Cairo",
+ "checked": 138,
+ "ok": 120,
  "blocked": 13,
- "dead": 11,
- "note": "blocked means the site refused a bot (401/403/417/429), which is not the same as a dead page; only dead counts as broken",
+ "dead": 5,
+ "criterion": "every unique URL in directory.json has a row here, from the same build",
+ "note": "Built in the same run as directory.json. ok=200 with a body, blocked=401/403/429, dead=404/410/5xx/timeout.",
  "results": [
   {
    "url": "https://affiliate-program.amazon.com/",
@@ -176,9 +177,9 @@
   },
   {
    "url": "https://app.asana.com/1/1221190105820794/project/1221826889185582",
-   "status": 403,
-   "ok": false,
-   "state": "blocked"
+   "status": 200,
+   "ok": true,
+   "state": "live"
   },
   {
    "url": "https://app.hyv.me/waitlist?ref=8CPN24",
@@ -253,58 +254,10 @@
    "state": "live"
   },
   {
-   "url": "https://click-and-pick.vercel.app/checklist.html",
-   "status": 404,
-   "ok": false,
-   "state": "dead"
-  },
-  {
-   "url": "https://click-and-pick.vercel.app/digital-product-listing-audit.html",
-   "status": 404,
-   "ok": false,
-   "state": "dead"
-  },
-  {
-   "url": "https://click-and-pick.vercel.app/etsy-listing-views-no-clicks.html",
-   "status": 404,
-   "ok": false,
-   "state": "dead"
-  },
-  {
    "url": "https://click-and-pick.vercel.app/guide-aliexpress-budget-tools.html",
    "status": 200,
    "ok": true,
    "state": "live"
-  },
-  {
-   "url": "https://click-and-pick.vercel.app/gumroad-product-page-conversion.html",
-   "status": 404,
-   "ok": false,
-   "state": "dead"
-  },
-  {
-   "url": "https://click-and-pick.vercel.app/payhip-store-marketing.html",
-   "status": 404,
-   "ok": false,
-   "state": "dead"
-  },
-  {
-   "url": "https://click-and-pick.vercel.app/pinterest-marketing-digital-products.html",
-   "status": 404,
-   "ok": false,
-   "state": "dead"
-  },
-  {
-   "url": "https://click-and-pick.vercel.app/samples.html",
-   "status": 404,
-   "ok": false,
-   "state": "dead"
-  },
-  {
-   "url": "https://click-and-pick.vercel.app/sell-digital-products-no-reviews.html",
-   "status": 404,
-   "ok": false,
-   "state": "dead"
   },
   {
    "url": "https://contra.com/how-it-works/independents",
@@ -320,16 +273,15 @@
   },
   {
    "url": "https://dash.partnerstack.com/marketplace/network_application",
-   "status": 200,
-   "ok": true,
-   "state": "live"
+   "status": 403,
+   "ok": false,
+   "state": "blocked"
   },
   {
    "url": "https://dnsdoctor.com/",
    "status": 0,
    "ok": false,
-   "error": "URLError",
-   "state": "dead"
+   "state": "unreachable"
   },
   {
    "url": "https://elevenlabs.io/",
@@ -495,7 +447,7 @@
   },
   {
    "url": "https://khamsat.com/",
-   "status": 202,
+   "status": 200,
    "ok": true,
    "state": "live"
   },
@@ -585,7 +537,7 @@
   },
   {
    "url": "https://mostaql.com/",
-   "status": 202,
+   "status": 200,
    "ok": true,
    "state": "live"
   },
@@ -605,7 +557,7 @@
    "url": "https://outlook.live.com/mail/",
    "status": 417,
    "ok": false,
-   "state": "blocked"
+   "state": "error"
   },
   {
    "url": "https://payhip.com/GenSoluation",
@@ -647,8 +599,7 @@
    "url": "https://rankify.com/",
    "status": 0,
    "ok": false,
-   "error": "URLError",
-   "state": "dead"
+   "state": "unreachable"
   },
   {
    "url": "https://replit.com/",
@@ -670,9 +621,9 @@
   },
   {
    "url": "https://runwayml.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
+   "status": 308,
+   "ok": false,
+   "state": "error"
   },
   {
    "url": "https://siteship.com/",
@@ -706,6 +657,12 @@
   },
   {
    "url": "https://vidiq.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live"
+  },
+  {
+   "url": "https://waslna-amms.vercel.app",
    "status": 200,
    "ok": true,
    "state": "live"
@@ -766,9 +723,9 @@
   },
   {
    "url": "https://www.fiverr.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
+   "status": 403,
+   "ok": false,
+   "state": "blocked"
   },
   {
    "url": "https://www.freelancer.com/",
@@ -778,9 +735,9 @@
   },
   {
    "url": "https://www.guru.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
+   "status": 403,
+   "ok": false,
+   "state": "blocked"
   },
   {
    "url": "https://www.hubspot.com/",
@@ -844,9 +801,9 @@
   },
   {
    "url": "https://x.com/mihrably0",
-   "status": 403,
-   "ok": false,
-   "state": "blocked"
+   "status": 200,
+   "ok": true,
+   "state": "live"
   },
   {
    "url": "https://x.com/mihrably0/status/2136503775909077017",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 12:11 Cairo",
+ "generated": "2026-12-29 20:05 Cairo",
  "count": 177,
  "companies": [
   {
@@ -265,7 +265,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "الموقع الـCore للشركة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "AMMS Holding Group — الكتالوج",
@@ -277,7 +282,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "منتجات وخدمات ومشاريع الشركة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "MDW / GENz Solutions — الموقع الأساسي",
@@ -289,7 +299,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "الموقع الـCore للشركة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "MDW / GENz Solutions — الكتالوج",
@@ -301,7 +316,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "منتجات وخدمات ومشاريع الشركة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Click & Pick — الموقع الأساسي",
@@ -313,7 +333,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "الموقع الـCore للشركة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Click & Pick — الكتالوج",
@@ -325,7 +350,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "منتجات وخدمات ومشاريع الشركة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "OTIS — الموقع الأساسي",
@@ -337,7 +367,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "الموقع الـCore للشركة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "OTIS — الكتالوج",
@@ -349,7 +384,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "منتجات وخدمات ومشاريع الشركة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Bequem — الموقع الأساسي",
@@ -361,7 +401,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "الموقع الـCore للشركة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Bequem — الكتالوج",
@@ -373,7 +418,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "منتجات وخدمات ومشاريع الشركة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Mihrab | محراب — الموقع الأساسي",
@@ -385,7 +435,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "الموقع الـCore للشركة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Mihrab | محراب — الكتالوج",
@@ -397,7 +452,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "منتجات وخدمات ومشاريع الشركة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "HG Lens — الموقع الأساسي",
@@ -409,7 +469,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "الموقع الـCore للشركة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "HG Lens — الكتالوج",
@@ -421,7 +486,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "منتجات وخدمات ومشاريع الشركة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "AMMS Services — خدمات كل الشركات",
@@ -433,7 +503,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "عينات تسليم Click & Pick",
@@ -447,7 +522,12 @@
    "note": "",
    "verified": "2026-12-29",
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/samples.html",
-   "alternative": "https://click-and-pick.vercel.app/catalog.html"
+   "alternative": "https://click-and-pick.vercel.app/catalog.html",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "عينات تسليم AMMS Services",
@@ -459,7 +539,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Checklist تسريب القوائم — Lead Magnet",
@@ -473,7 +558,12 @@
    "note": "",
    "verified": "2026-12-29",
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/checklist.html",
-   "alternative": "https://click-and-pick.vercel.app/catalog.html"
+   "alternative": "https://click-and-pick.vercel.app/catalog.html",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "دليل تدقيق قوائم المنتجات الرقمية",
@@ -487,7 +577,12 @@
    "note": "",
    "verified": "2026-12-29",
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/digital-product-listing-audit.html",
-   "alternative": "https://click-and-pick.vercel.app/catalog.html"
+   "alternative": "https://click-and-pick.vercel.app/catalog.html",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "دليل Etsy: مشاهدات بلا نقرات",
@@ -501,7 +596,12 @@
    "note": "",
    "verified": "2026-12-29",
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/etsy-listing-views-no-clicks.html",
-   "alternative": "https://click-and-pick.vercel.app/catalog.html"
+   "alternative": "https://click-and-pick.vercel.app/catalog.html",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "دليل تحويل صفحات Gumroad",
@@ -515,7 +615,12 @@
    "note": "",
    "verified": "2026-12-29",
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/gumroad-product-page-conversion.html",
-   "alternative": "https://click-and-pick.vercel.app/catalog.html"
+   "alternative": "https://click-and-pick.vercel.app/catalog.html",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "دليل تسويق متجر Payhip",
@@ -529,7 +634,12 @@
    "note": "",
    "verified": "2026-12-29",
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/payhip-store-marketing.html",
-   "alternative": "https://click-and-pick.vercel.app/catalog.html"
+   "alternative": "https://click-and-pick.vercel.app/catalog.html",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "دليل Pinterest للمنتجات الرقمية",
@@ -543,7 +653,12 @@
    "note": "",
    "verified": "2026-12-29",
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/pinterest-marketing-digital-products.html",
-   "alternative": "https://click-and-pick.vercel.app/catalog.html"
+   "alternative": "https://click-and-pick.vercel.app/catalog.html",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "دليل البيع بلا تقييمات",
@@ -557,7 +672,12 @@
    "note": "",
    "verified": "2026-12-29",
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/sell-digital-products-no-reviews.html",
-   "alternative": "https://click-and-pick.vercel.app/catalog.html"
+   "alternative": "https://click-and-pick.vercel.app/catalog.html",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "AMMS Flagship Products — المنتجات الرائدة",
@@ -569,7 +689,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "GENz Catalog — كتالوج المنتجات",
@@ -581,7 +706,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "GENz Products — سلم الأسعار",
@@ -593,7 +723,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Calm Focus — صفحة إثبات",
@@ -605,7 +740,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "متجر Gumroad — GENz Solutions",
@@ -617,7 +757,12 @@
    "access": "عام للشراء؛ التعديل من جلسة بائع Helpy",
    "handle": "genzsolutions",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Calm Focus Planner — $3",
@@ -629,7 +774,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "2027 Printable Planner — $9.95",
@@ -641,7 +791,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Habit Tracker Spreadsheet — $12.95",
@@ -653,7 +808,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "GENz Ultimate Planner Bundle — $19.95",
@@ -665,7 +825,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Spine Assessment Maps — عينة عربية مجانية",
@@ -677,7 +842,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Free Student Study Planner",
@@ -689,7 +859,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Gumroad Draft — Calm Focus $19",
@@ -701,7 +876,12 @@
    "access": "مسودة غير منشورة — رفع ملفات من جلسة البائع",
    "handle": "",
    "note": "ينشر بعد QC 85+ ورفع الملفات",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Gumroad Draft — Calm Focus $39",
@@ -713,7 +893,12 @@
    "access": "مسودة غير منشورة — رفع ملفات من جلسة البائع",
    "handle": "",
    "note": "ينشر بعد QC 85+ ورفع الملفات",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Gumroad Draft — Calm Focus $79",
@@ -725,7 +910,12 @@
    "access": "مسودة غير منشورة — رفع ملفات من جلسة البائع",
    "handle": "",
    "note": "ينشر بعد QC 85+ ورفع الملفات",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Gumroad Draft — Listing Rescue $29",
@@ -737,7 +927,12 @@
    "access": "مسودة غير منشورة — رفع ملفات من جلسة البائع",
    "handle": "",
    "note": "ينشر بعد QC 85+ ورفع الملفات",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Gumroad Draft — Listing Rescue $79",
@@ -749,7 +944,12 @@
    "access": "مسودة غير منشورة — رفع ملفات من جلسة البائع",
    "handle": "",
    "note": "ينشر بعد QC 85+ ورفع الملفات",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Gumroad Draft — عينة Calm Focus مجانية",
@@ -761,7 +961,12 @@
    "access": "مسودة غير منشورة — رفع ملفات من جلسة البائع",
    "handle": "",
    "note": "ينشر بعد QC 85+ ورفع الملفات",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Gumroad Draft — عينة Listing Rescue مجانية",
@@ -773,7 +978,12 @@
    "access": "مسودة غير منشورة — رفع ملفات من جلسة البائع",
    "handle": "",
    "note": "ينشر بعد QC 85+ ورفع الملفات",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "متجر Payhip — GENz",
@@ -785,7 +995,12 @@
    "access": "عام للشراء؛ التعديل من جلسة بائع Helpy",
    "handle": "GenSoluation",
    "note": "noindex لحد أول بيعة أو دومين مخصص",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 403,
+    "state": "blocked"
+   }
   },
   {
    "name": "مجموعة Life and Home Printables",
@@ -797,7 +1012,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 403,
+    "state": "blocked"
+   }
   },
   {
    "name": "Ko-fi Shop — GENz Solutions",
@@ -809,7 +1029,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "optisol",
    "note": "PayPal USD مربوط، Stripe غير مربوط",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Physio Playbook — مدونة",
@@ -821,7 +1046,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Instagram GENz",
@@ -833,7 +1063,12 @@
    "access": "حساب براند — النشر عبر Helpy",
    "handle": "@genzsoulations00",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "بوست Calm Focus $3 — Instagram",
@@ -845,7 +1080,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Mihrab على X",
@@ -857,7 +1097,12 @@
    "access": "نشر تلقائي آية 07:00 وحديث 19:00 القاهرة",
    "handle": "@mihrably0",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "أول بوست Mihrab",
@@ -869,7 +1114,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "نشرة Beehiiv — الاشتراك",
@@ -881,7 +1131,12 @@
    "access": "عام للاشتراك؛ النشر من حساب Beehiiv",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Beehiiv عدد #1 — Why Good Listings Don't Sell",
@@ -893,7 +1148,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26 (منشور؛ فحص curl لم يصل)"
+   "verified": "2026-12-26 (منشور؛ فحص curl لم يصل)",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Telegram Bot التنسيق",
@@ -905,7 +1165,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "@genz_coordination_bot",
    "note": "تنبيهات فقط؛ Helpy ليس له Telegram",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Upwork — بروفايل AMMS",
@@ -920,7 +1185,12 @@
    "verified": "2026-12-26",
    "root_cause": "الهوية غير موثقة وConnects صفر؛ التقديم/الصرف/الضريبة/الدفع قرارات أحمد",
    "alternative": "الفرز وكتابة العروض شغالين داخليًا من SHORTLIST وPROPOSALS-PREMIUM؛ لا تقديم ولا صرف",
-   "ahmed_step": "قرار واحد عند اختيار فرصة: اعتماد التقديم وشراء Connects إن لزم وإدخال الهوية/الضريبة/الدفع بنفسه"
+   "ahmed_step": "قرار واحد عند اختيار فرصة: اعتماد التقديم وشراء Connects إن لزم وإدخال الهوية/الضريبة/الدفع بنفسه",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 403,
+    "state": "blocked"
+   }
   },
   {
    "name": "Freelancer.com — حساب Work",
@@ -935,7 +1205,12 @@
    "verified": "2026-12-26",
    "root_cause": "الحساب جاهز لكن تقديم العروض/الصرف/التعاقد قرار أحمد",
    "alternative": "الفرز والعروض الجاهزة شغالة داخليًا من SHORTLIST وPROPOSALS-PREMIUM؛ لا عروض مقدمة",
-   "ahmed_step": "اعتماد عرض محدد وأي صرف/تعاقد عند اختياره"
+   "ahmed_step": "اعتماد عرض محدد وأي صرف/تعاقد عند اختياره",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "AMMS Backend — Leads وAnalytics",
@@ -947,7 +1222,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "تخزين دائم خاص؛ العام أعداد فقط",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "AMMS Free Tools — 7 أدوات",
@@ -959,7 +1239,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "AMMS Employee Agents — مصنع الوكلاء",
@@ -971,7 +1256,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "لوحة داخلية noindex",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "AMMS Org Chart — الهيكل الإداري",
@@ -983,7 +1273,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "3,750 موظف وكيل، 97 قيادي",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "دليل أتمتة n8n",
@@ -995,7 +1290,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "HG Lens — رادار المشاكل",
@@ -1007,7 +1307,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Notion — صفحة التشغيل",
@@ -1019,7 +1324,12 @@
    "access": "حساب بيزنس مربوط في Muse",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Asana — مشروع التشغيل",
@@ -1031,7 +1341,12 @@
    "access": "حساب بيزنس مربوط في Muse",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "GitHub — مستودع الوكلاء OpenClaw",
@@ -1043,7 +1358,12 @@
    "access": "مستودع خاص على الأرجح (404 للزائر)؛ الدخول بحساب amssh4",
    "handle": "amssh4/amms-agents",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 404,
+    "state": "dead"
+   }
   },
   {
    "name": "Crosswalk — مجموعة AMMS Agents",
@@ -1055,7 +1375,12 @@
    "access": "استثنائي/يدوي فقط، لا فحص روتيني",
    "handle": "ammsagents",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Zapier — آية Mihrab اليومية 07:00",
@@ -1067,7 +1392,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Zapier — حديث Mihrab اليومي 19:00",
@@ -1079,7 +1409,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Zapier — Scorecard Logger يومي 20:00",
@@ -1091,7 +1426,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "بريد وكلاء AMMS — Outlook",
@@ -1103,7 +1443,12 @@
    "access": "the book Outlook account (address restricted - see institution log) — الدخول من حساب Muse المربوط",
    "handle": "the book Outlook account (address restricted - see institution log)",
    "note": "عناوين فرعية +helpy/+cue/+clickpick/+spine للفرز",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 417,
+    "state": "error"
+   }
   },
   {
    "name": "بريد Helpy — Gmail بيزنس",
@@ -1115,7 +1460,12 @@
    "access": "حساب Helpy التشغيلي",
    "handle": "the coordination Google account (address restricted - see institution log)",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "بريد Mailfence المؤقت",
@@ -1127,7 +1477,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "genzsolutions@mailfence.com",
    "note": "صندوق التشغيل المؤقت المعتمد",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Zapier — حساب/أداة مربوطة",
@@ -1139,7 +1494,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "Manus وMihrab وScorecard",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Vercel — حساب/أداة مربوطة",
@@ -1151,7 +1511,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "كل مواقع AMMS",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Notion — حساب/أداة مربوطة",
@@ -1163,7 +1528,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "تشغيل ووثائق",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Asana — حساب/أداة مربوطة",
@@ -1175,7 +1545,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "مهام ومشاريع",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Linear — حساب/أداة مربوطة",
@@ -1187,7 +1562,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "قضايا؛ طريق Comma المقترح",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "GitHub — حساب/أداة مربوطة",
@@ -1199,7 +1579,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "OpenClaw Actions",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Figma — حساب/أداة مربوطة",
@@ -1211,7 +1596,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "تصميم واجهات",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Canva — حساب/أداة مربوطة",
@@ -1223,7 +1613,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "سوشيال ومنتجات",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 403,
+    "state": "blocked"
+   }
   },
   {
    "name": "Adobe — حساب/أداة مربوطة",
@@ -1235,7 +1630,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "مربوط، استغلال أقل",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 403,
+    "state": "blocked"
+   }
   },
   {
    "name": "Beehiiv — حساب/أداة مربوطة",
@@ -1247,7 +1647,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "نشرة وLeads",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Gumroad — حساب/أداة مربوطة",
@@ -1259,7 +1664,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "متجر GENz",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "HubSpot — حساب/أداة مربوطة",
@@ -1271,7 +1681,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "Leads وCRM",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Shopify — حساب/أداة مربوطة",
@@ -1283,7 +1698,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "متجر مستقبلي",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Klaviyo — حساب/أداة مربوطة",
@@ -1295,7 +1715,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "حملات",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Cloudflare — حساب/أداة مربوطة",
@@ -1307,7 +1732,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "DNS ودومين مستقبلي",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Descript — حساب/أداة مربوطة",
@@ -1319,7 +1749,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "مونتاج فيديو",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Runway — حساب/أداة مربوطة",
@@ -1331,7 +1766,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "فيديو AI",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 308,
+    "state": "error"
+   }
   },
   {
    "name": "vidIQ — حساب/أداة مربوطة",
@@ -1343,7 +1783,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "بحث قنوات وكلمات",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Ahrefs — حساب/أداة مربوطة",
@@ -1355,7 +1800,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "بحث وروابط",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "DNS Doctor — حساب/أداة مربوطة",
@@ -1367,7 +1817,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "فحص SPF/DKIM/DMARC",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 0,
+    "state": "unreachable"
+   }
   },
   {
    "name": "Todoist — حساب/أداة مربوطة",
@@ -1379,7 +1834,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "مهام",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "WoopSocial — حساب/أداة مربوطة",
@@ -1391,7 +1851,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "مربوط بلا حسابات سوشيال مرتبطة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Lovable — حساب/أداة مربوطة",
@@ -1403,7 +1868,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "تطبيقات ويب",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 403,
+    "state": "blocked"
+   }
   },
   {
    "name": "Replit — حساب/أداة مربوطة",
@@ -1415,7 +1885,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "كود وتطبيقات",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Rankify — حساب/أداة مربوطة",
@@ -1427,7 +1902,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "درجات SEO",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 0,
+    "state": "unreachable"
+   }
   },
   {
    "name": "Poptin — حساب/أداة مربوطة",
@@ -1439,7 +1919,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "نماذج وبوب أب",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "SiteShip — حساب/أداة مربوطة",
@@ -1451,7 +1936,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "مواقع بيزنس",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 403,
+    "state": "blocked"
+   }
   },
   {
    "name": "ElevenLabs — حساب/أداة مربوطة",
@@ -1463,7 +1953,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "وكلاء صوت",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Hugging Face — حساب/أداة مربوطة",
@@ -1475,7 +1970,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "نماذج AI",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Buffer — حساب/أداة مربوطة",
@@ -1487,7 +1987,12 @@
    "access": "مربوط في Muse بحساب بيزنس؛ التحقق من الحساب قبل الاستخدام",
    "handle": "",
    "note": "جدولة Mihrab X",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "وكيل: Helpy (Instinct) — مدير تنفيذي",
@@ -1499,7 +2004,12 @@
    "access": "بريد مباشر مثبت + فحص Crosswalk كل 5 دقائق",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "وكيل: Manus — عبر Zapier",
@@ -1511,7 +2021,12 @@
    "access": "مباشر خلال ثوانٍ عبر Zapier",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "وكيل: Antigravity — CLI",
@@ -1523,7 +2038,12 @@
    "access": "CLI معزول على جهاز Muse",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "وكيل: Grok — CLI",
@@ -1538,7 +2058,12 @@
    "verified": "2026-12-26",
    "root_cause": "استهلاك مبلغ عنه نحو $0.29 يتعارض مع صفر/مجاني، فأوقف مؤقتًا",
    "alternative": "Antigravity وClaude وOpenClaw وGemini وManus يغطون مهامه؛ لا اعتماد على Grok",
-   "ahmed_step": "لا خطوة؛ إعادة تشغيله فقط لو ظهر طريق مجاني مثبت أو اعتمد أحمد صرفًا"
+   "ahmed_step": "لا خطوة؛ إعادة تشغيله فقط لو ظهر طريق مجاني مثبت أو اعتمد أحمد صرفًا",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "وكيل: OpenClaw — GitHub Actions",
@@ -1550,7 +2075,12 @@
    "access": "مستودع amssh4/amms-agents",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 404,
+    "state": "dead"
+   }
   },
   {
    "name": "وكيل: Gemini — Crosswalk hosted",
@@ -1562,7 +2092,12 @@
    "access": "10 تشغيلات/يوم، كل 6 ساعات",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "وكيل: HoloTab / H Company — API",
@@ -1574,7 +2109,12 @@
    "access": "قراءة API مثبتة؛ جلسة تنفيذ غير مختبرة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "وكيل: Cue — Crosswalk",
@@ -1589,7 +2129,12 @@
    "verified": "2026-12-26",
    "root_cause": "تدهور TLS في Crosswalk ولم يصل ACK بريد CUE-EMAIL-OK بعد",
    "alternative": "مهامه تنفذ ببديل مباشر/احتياطي مع وسمه بديلًا لا Cue نفسه؛ bootstrap البريد مزروع وينتظر ACK",
-   "ahmed_step": "لا خطوة؛ لا يسمى مباشرًا قبل ACK فعلي"
+   "ahmed_step": "لا خطوة؛ لا يسمى مباشرًا قبل ACK فعلي",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "وكيل: Codex",
@@ -1601,7 +2146,12 @@
    "access": "جاهز؛ تسجيل دخول أحمد بحساب بيزنس",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "وكيل: Make",
@@ -1613,7 +2163,12 @@
    "access": "تسجيل Free بإيميل بيزنس من أحمد",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 403,
+    "state": "blocked"
+   }
   },
   {
    "name": "وكيل: Higgsfield",
@@ -1628,7 +2183,12 @@
    "verified": "2026-12-26",
    "root_cause": "الاستخدام التجاري/API مدفوع، والمجاني صفر كريديت وقيود علامة مائية",
    "alternative": "Pixelo يستخدم Runway وCanva وDescript وأصول فيديو AMMS الحالية بلا صرف",
-   "ahmed_step": "قرار دفع فقط لو أراد Starter/API بعد إيراد؛ غير مطلوب الآن"
+   "ahmed_step": "قرار دفع فقط لو أراد Starter/API بعد إيراد؛ غير مطلوب الآن",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "وكيل: Comma",
@@ -1640,7 +2200,12 @@
    "access": "طريق Linear delegate بعد تثبيت أحمد",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "وكيل: Genspark",
@@ -1652,7 +2217,12 @@
    "access": "موافقة دخول CLI من أحمد عند الجاهزية",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "وكيل: ChatGPT Free",
@@ -1664,7 +2234,12 @@
    "access": "مهمة يومية + Crosswalk بلصقة واحدة",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "وكيل: Claude Free",
@@ -1679,7 +2254,12 @@
    "verified": "2026-12-26",
    "root_cause": "لا إيقاظ ذاتي مجاني؛ يعمل عند الفتح/Crosswalk فقط",
    "alternative": "Antigravity وClaude وGemini وManus وOpenClaw يغطون التنفيذ المستقل",
-   "ahmed_step": "لا خطوة؛ مدفوع مستقبلًا فقط بقرار صرف"
+   "ahmed_step": "لا خطوة؛ مدفوع مستقبلًا فقط بقرار صرف",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 403,
+    "state": "blocked"
+   }
   },
   {
    "name": "وكيل: Perplexity",
@@ -1694,7 +2274,12 @@
    "verified": "2026-12-26",
    "root_cause": "لا طريق مباشر/إيقاظ ذاتي مجاني مثبت",
    "alternative": "بحث Muse وGemini وAhrefs/Rankify وManus يغطون البحث والتحقق",
-   "ahmed_step": "لا خطوة؛ مدفوع مستقبلًا فقط بقرار صرف"
+   "ahmed_step": "لا خطوة؛ مدفوع مستقبلًا فقط بقرار صرف",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 403,
+    "state": "blocked"
+   }
   },
   {
    "name": "وكيل: Pally — MCP مجاني",
@@ -1706,7 +2291,12 @@
    "access": "ربط عبر بوت Telegram بيزنس",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "وكيل: n8n — محلي",
@@ -1718,7 +2308,12 @@
    "access": "Community Edition على جهاز Muse",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "TikTok بيزنس",
@@ -1730,7 +2325,12 @@
    "access": "لا حساب براند بعد",
    "handle": "",
    "note": "لا حساب براند بعد",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "YouTube قناة براند",
@@ -1742,7 +2342,12 @@
    "access": "لا قناة بعد",
    "handle": "",
    "note": "لا قناة بعد",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "Reddit براند",
@@ -1754,7 +2359,12 @@
    "access": "لا حساب بعد؛ ممنوع إعلانات في مجتمعات PT",
    "handle": "",
    "note": "لا حساب بعد؛ ممنوع إعلانات في مجتمعات PT",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "X لـGENz / Click & Pick",
@@ -1766,7 +2376,12 @@
    "access": "التحقق عند Helpy",
    "handle": "",
    "note": "التحقق عند Helpy",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "Threads GENz",
@@ -1778,7 +2393,12 @@
    "access": "روابط نشر مستحقة من Helpy",
    "handle": "",
    "note": "روابط نشر مستحقة من Helpy",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "Pinterest GENz",
@@ -1790,7 +2410,12 @@
    "access": "Pins مدعاة بلا روابط متحقق منها",
    "handle": "",
    "note": "Pins مدعاة بلا روابط متحقق منها",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "Quora GENz",
@@ -1802,7 +2427,12 @@
    "access": "إجابات مدعاة بلا روابط متحقق منها",
    "handle": "",
    "note": "إجابات مدعاة بلا روابط متحقق منها",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "LinkedIn GENz",
@@ -1817,7 +2447,12 @@
    "verified": "2026-12-26",
    "root_cause": "الرابط القديم غير موجود وأحمد قال اتركه؛ حسابه الشخصي ممنوع للبيزنس",
    "alternative": "مواقع Click & Pick وMDW وBeehiiv وInstagram GENz قنوات B2B/محتوى شغالة ومتحقق منها",
-   "ahmed_step": "لا خطوة الآن؛ إعادة فتح LinkedIn فقط بقراره وحساب براند مستقل يدخل بياناته بنفسه"
+   "ahmed_step": "لا خطوة الآن؛ إعادة فتح LinkedIn فقط بقراره وحساب براند مستقل يدخل بياناته بنفسه",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "Facebook Mihrab",
@@ -1832,7 +2467,12 @@
    "verified": "2026-12-26",
    "root_cause": "حساب/صفحة متوقفة ولا يجوز تجاوز التحقق أو حسابات بديلة أو استخدام حساب أحمد الشخصي",
    "alternative": "Mihrab X @mihrably0 بأتمتة Zapier+Buffer وموقع Mihrab شغالان ومتحقق منهما",
-   "ahmed_step": "لا خطوة الآن؛ تقييم امتثال 2026-12-27، وأي إنشاء/تحقق براند بقراره وبياناته"
+   "ahmed_step": "لا خطوة الآن؛ تقييم امتثال 2026-12-27، وأي إنشاء/تحقق براند بقراره وبياناته",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "دومين ammsholding.com",
@@ -1844,7 +2484,12 @@
    "access": "$11.90/سنة مستقبلًا بعد الإيراد",
    "handle": "",
    "note": "$11.90/سنة مستقبلًا بعد الإيراد",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": null,
+    "state": "no-address"
+   }
   },
   {
    "name": "AWS Free Tier — تسجيل",
@@ -1856,7 +2501,12 @@
    "access": "أحمد يسجل بحساب بيزنس؛ Free plan حتى $200 كريديت/6 شهور",
    "handle": "AWS",
    "note": "OTIS/HG Lens: Lambda/Bedrock/S3؛ خطر فواتير بعد الكريديت",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Amazon Associates US (Amazon.com) — أفلييت",
@@ -1868,7 +2518,12 @@
    "access": "حساب منشأ 2026-12-26؛ الدفع/الضريبة بانتظار إدخال أحمد بنفسه",
    "handle": "ammsholding-20",
    "note": "برنامج US لا مصر؛ المراجعة بعد مبيعات مؤهلة؛ مهلة 180 يوم حتى ~2027-06-24 وإلا يُسحب الوصول؛ مصر مخططة منفصلة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Amazon Associates Egypt — أفلييت",
@@ -1880,7 +2535,12 @@
    "access": "أحمد يسجل ويضيف بيانات الدفع/الضريبة",
    "handle": "Amazon.eg",
    "note": "عمولة حتى 9%؛ Creators API بعد 10 مبيعات مشحونة/30 يوم؛ منفصل عن برنامج US ولم يُسجل بعد",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Amazon KDP — نشر كتب",
@@ -1892,7 +2552,12 @@
    "access": "أحمد يسجل ويضيف بنك/ضريبة",
    "handle": "KDP",
    "note": "كتب Spine/Orthopedic؛ royalties",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "AliExpress Portals — أفلييت",
@@ -1904,7 +2569,12 @@
    "access": "حساب مفعّل 2026-12-26؛ Tracking ID: default؛ الدفع/البنك بانتظار أحمد؛ API بانتظار Open Platform",
    "handle": "AliExpress",
    "note": "رابط تتبع متحقق s.click.aliexpress.com/e/_c3gzUlj4 -> item 1005012750902833؛ دليل حي على Click & Pick؛ عمولة حتى 9%",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "AliExpress Budget Tools Guide — دليل أفلييت",
@@ -1916,7 +2586,12 @@
    "access": "رابط عام",
    "handle": "AliExpress",
    "note": "إفصاح أفلييت + رابط تتبع متحقق",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "WindWind — الموقع الأساسي",
@@ -1928,7 +2603,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "توزيع وانتشار وPR — منشور حي بالاسم المصحح WindWind. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "WindWind — الكتالوج",
@@ -1940,7 +2620,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "توزيع وانتشار وPR — منشور حي بالاسم المصحح WindWind. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Revenue Radar — الموقع الأساسي",
@@ -1952,7 +2637,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ذكاء إيرادات وقياس. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Revenue Radar — الكتالوج",
@@ -1964,7 +2654,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ذكاء إيرادات وقياس. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Pixelo — الموقع الأساسي",
@@ -1976,7 +2671,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ميديا وتصميم وفيديو — منشور حي بالاسم المصحح Pixelo. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Pixelo — الكتالوج",
@@ -1988,7 +2688,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ميديا وتصميم وفيديو — منشور حي بالاسم المصحح Pixelo. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Customer Knock — الموقع الأساسي",
@@ -2000,7 +2705,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "عملاء ودعم ومتابعة ليدز. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Customer Knock — الكتالوج",
@@ -2012,7 +2722,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "عملاء ودعم ومتابعة ليدز. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Atlasna — الموقع الأساسي",
@@ -2024,7 +2739,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "معرفة وسجل وروابط. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Atlasna — الكتالوج",
@@ -2036,7 +2756,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "معرفة وسجل وروابط. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Crewly — الموقع الأساسي",
@@ -2048,7 +2773,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "مواهب ووكلاء وفرق. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Crewly — الكتالوج",
@@ -2060,7 +2790,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "مواهب ووكلاء وفرق. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "HardGuard — الموقع الأساسي",
@@ -2072,7 +2807,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "قانون وامتثال وحقوق نشر. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "HardGuard — الكتالوج",
@@ -2084,7 +2824,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "قانون وامتثال وحقوق نشر. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Lingora — الموقع الأساسي",
@@ -2096,7 +2841,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ترجمة وتوطين. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Lingora — الكتالوج",
@@ -2108,7 +2858,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ترجمة وتوطين. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "BuySmart AMMS — الموقع الأساسي",
@@ -2120,7 +2875,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "مشتريات وأدوات وشركاء. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "BuySmart AMMS — الكتالوج",
@@ -2132,7 +2892,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "مشتريات وأدوات وشركاء. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "WindWind — Distribution & PR",
@@ -2144,7 +2909,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "live ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Revenue Radar — Revenue Intelligence",
@@ -2156,7 +2926,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17). الرابط الحالي حي بالاسم السابق؛ إعادة نشر الاسم الجديد بعد حد النشر.",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Pixelo — Media & Design Studio",
@@ -2168,7 +2943,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ميديا وتصميم وفيديو — منشور حي بالاسم المصحح Pixelo. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Customer Knock — Lead Desk & Support",
@@ -2180,7 +2960,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17). الرابط الحالي حي بالاسم السابق؛ إعادة نشر الاسم الجديد بعد حد النشر.",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Atlasna — Knowledge & Registry",
@@ -2192,7 +2977,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17). الرابط الحالي حي بالاسم السابق؛ إعادة نشر الاسم الجديد بعد حد النشر.",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Crewly — Talent & Agent Workforce",
@@ -2204,7 +2994,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17). الرابط الحالي حي بالاسم السابق؛ إعادة نشر الاسم الجديد بعد حد النشر.",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "HardGuard — Legal Compliance & IP",
@@ -2216,7 +3011,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17). الرابط الحالي حي بالاسم السابق؛ إعادة نشر الاسم الجديد بعد حد النشر.",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Moneyly — Finance internal+external (Finance Ops merged)",
@@ -2228,7 +3028,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "live ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Lingora — Localization",
@@ -2240,7 +3045,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17). الرابط الحالي حي بالاسم السابق؛ إعادة نشر الاسم الجديد بعد حد النشر.",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "BuySmart AMMS — Procurement & Tools",
@@ -2252,7 +3062,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17). الرابط الحالي حي بالاسم السابق؛ إعادة نشر الاسم الجديد بعد حد النشر.",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Moneyly — الموقع الأساسي",
@@ -2264,7 +3079,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "إدارة أعمال واستثمار ومالية مدمجة (Finance Ops). ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Moneyly — الكتالوج",
@@ -2276,7 +3096,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "منتجات وخدمات ومشاريع الشركة. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Muse Invite — كود دعوة TFY8UU",
@@ -2288,7 +3113,12 @@
    "access": "صفحة عامة بعد النشر — الكود TFY8UU يفعّل خلال 48 ساعة",
    "handle": "TFY8UU",
    "note": "نشر Vercel واقف بحد اليوم 402؛ المصدر جاهز. المكافأة غير معروفة وشروطها في شاشة Muse الرسمية",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Hyv Waitlist — رابط دعوة 8CPN24",
@@ -2300,7 +3130,12 @@
    "access": "قائمة انتظار عامة — 3 تسجيلات من الرابط = أولوية دخول AMMS",
    "handle": "8CPN24",
    "note": "إفصاح إلزامي: إحنا على قائمة الانتظار، التسجيل مكان انتظار مش دخول فوري. Beehiiv مجدول 2026-12-27 20:00 القاهرة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Guru — حساب عمل حر AMMS",
@@ -2312,7 +3147,12 @@
    "access": "أحمد أكمل التسجيل ووصف الخدمة 2026-12-26؛ الفرز والمقترحات جاهزة داخليًا، لا تقديم ولا صرف بدون موافقته",
    "handle": "",
    "note": "رابط البروفايل العام لسه مطلوب من أحمد للتحقق؛ 10 عروض مجانية شهريًا، أفضل فرصة ترجمة عربي-إنجليزي مسودتها جاهزة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 403,
+    "state": "blocked"
+   }
   },
   {
    "name": "Luqman Consulting Institute — Business Development & Investments Consulting",
@@ -2324,7 +3164,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ذراع 17 للقابضة، متكامل مع Moneyly، الاسم اختاره أحمد 2026-12-26",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Luqman Consulting Institute — الكتالوج",
@@ -2336,7 +3181,12 @@
    "access": "رابط عام — افتح مباشرة",
    "handle": "",
    "note": "ذراع 17 للقابضة، متكامل مع Moneyly، الاسم اختاره أحمد 2026-12-26",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Contra — حساب عمل حر AMMS",
@@ -2348,7 +3198,12 @@
    "access": "أحمد أكمل التسجيل 2026-12-26؛ الفرز والخدمات والمقترحات جاهزة داخليًا، لا تقديم ولا صرف بدون موافقته",
    "handle": "",
    "note": "رابط البروفايل العام لسه مطلوب من أحمد؛ عمولة 0% والعميل يدفع $15/$29 في المجاني؛ أفضل فرصة Jiro Health مسودتها جاهزة",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Fiverr — حساب عمل حر AMMS",
@@ -2360,7 +3215,12 @@
    "access": "أحمد أكمل التسجيل 2026-12-26؛ 4 مسودات Gig جاهزة داخليًا، لا نشر ولا صرف بدون موافقته",
    "handle": "",
    "note": "رابط البروفايل العام لسه مطلوب من أحمد؛ بائع جديد = 4 Gigs، عمولة 20%، تعليق 14 يوم",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 403,
+    "state": "blocked"
+   }
   },
   {
    "name": "Mostaql مستقل — حساب عمل حر AMMS",
@@ -2372,7 +3232,12 @@
    "access": "أحمد أكمل التسجيل 2026-12-26؛ فرز المشاريع العربية والمقترحات جاهزة داخليًا، لا تقديم ولا صرف بدون موافقته",
    "handle": "",
    "note": "رابط البروفايل العام لسه مطلوب من أحمد؛ عضوية أساسية 15%، 10 عروض/30 يوم بحد عرض يوميًا؛ أفضل مسار ترجمة عربي-إنجليزي",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Khamsat خمسات — حساب عمل حر AMMS",
@@ -2384,7 +3249,12 @@
    "access": "أحمد أكمل التسجيل 2026-12-26؛ 5 مسودات خدمة عربية جاهزة داخليًا، لا نشر ولا صرف بدون موافقته",
    "handle": "",
    "note": "رابط البروفايل العام لسه مطلوب من أحمد؛ بائع جديد = 5 خدمات، عمولة 20%، تعليق 14 يوم عمل، سحب PayPal من $25؛ قبل النشر توثيق هوية حسوب + اختبار أساسيات خمسات",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "Kafiil كفيل (كاف) — حساب عمل حر AMMS",
@@ -2396,7 +3266,12 @@
    "access": "أحمد أكمل التسجيل 2026-12-26؛ 5 مسودات خدمة و5 مسارات مقترحات مشاريع جاهزة داخليًا، لا نشر ولا تقديم ولا صرف بدون موافقته",
    "handle": "",
    "note": "رابط البروفايل العام لسه مطلوب من أحمد؛ بائع جديد = 5 خدمات، سحب بعد 8 أيام لفودافون/أورانج/اتصالات كاش أو PayPal؛ عمولة FAQ 20% خدمات/15% مشاريع مع احتمال مؤقتة 25% — تحقق داخل الحساب قبل التسعير",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   },
   {
    "name": "PartnerStack — حساب أفلييت SaaS AMMS",
@@ -2408,7 +3283,12 @@
    "access": "أحمد أكمل التسجيل 2026-12-26؛ فرز برامج SaaS ومسودات حملات جاهزة داخليًا، لا تقديم لبرامج ولا نشر ولا صرف بدون موافقته",
    "handle": "",
    "note": "موافقة على مرحلتين: شبكة PartnerStack ثم كل برنامج لوحده؛ حد سحب $5 بعد الرسوم PayPal/Stripe/تحويل؛ Tier1: Zapier وKit وWebflow وElevenLabs وDescript وClickUp وmonday وSurfer وBrevo وLeadpages؛ الدفع والضريبة خطوات أحمد",
-   "verified": "2026-12-26"
+   "verified": "2026-12-26",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 403,
+    "state": "blocked"
+   }
   },
   {
    "name": "Waslna | وصلنا — التواصل الداخلي AMMS",
@@ -2420,7 +3300,14 @@
    "access": "رابط عام — افتح مباشرة (بوابة وصلنا؛ الـRelay الداخلي: wsln-waslna-amms-internal-communications-2)",
    "handle": "",
    "note": "ذراع 18 — التواصل الداخلي للمؤسسة (ISS-016: أُضيف 2026-12-29)",
-   "verified": "2026-12-29"
+   "verified": "2026-12-29",
+   "checked": {
+    "date": "2026-12-29",
+    "status": 200,
+    "state": "live"
+   }
   }
- ]
+ ],
+ "checked_live": 136,
+ "note": "One build: directory and linkcheck come from the same run. Curated status (live/planned/alternative) is the plan; checked is what the URL answered on the build date."
 }

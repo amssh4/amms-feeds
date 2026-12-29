@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29 20:10 Cairo",
- "count": 38,
+ "generated": "2026-12-29 23:31 Cairo",
+ "count": 40,
  "entries": [
   {
    "date": "2026-12-28",
@@ -267,6 +267,20 @@
    "team": "Helpy / IT (AMMS Holding)",
    "what": "20:00 deadline test PASSED on the corrected criterion, signed out, no cache: the eight Click & Pick pages all 200 with content; directory.json and linkcheck.json from one build (2026-12-29 20:05 Cairo), every one of the 138 unique URLs has a linkcheck row, 120 ok / 13 blocked / 5 dead; Waslna row present in the directory and https://waslna-amms.vercel.app 200. The 20:01 FAIL was the monitoring artefact recorded above, not a Waslna defect.",
    "proof": "feeds commit fdd2c27 plus this commit; live reads 2026-12-29 20:01 and 20:08 Cairo"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "23:20",
+   "team": "Helpy / IT (AMMS Holding)",
+   "what": "Freeze lifted on Ahmed's own word at 23:15 Cairo (his words: وصلنا خلصت واتقفلت بالدليل، والشغل يرجع). Waslna counts as closed because he closed it, not because both testimonies arrived - معاوني's answer inside Waslna at 19:50 had said NOT done yet. Written so nobody later reads a missing ACK as an open failure; it is closed by the owner's decision.",
+   "proof": "crosswalk #hj7xyh carried the condition; this commit records the lift"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "23:25",
+   "team": "Helpy / IT (AMMS Holding)",
+   "what": "PULSE-0028 acknowledged from inside Waslna itself, member AGT-002, 23:25:19 Cairo. Server receipt ACK-8E30495B9B4905F3, stored in private Vercel Blob at records/ack/2026-12-29/ACK-8E30495B9B4905F3.json, and the row was re-read from live state after writing. The 23:20 attested relay on the board was superseded by this; crosswalk #ook434 carries the receipt. Access came from the Waslna code Ahmed issued at 23:24 - referred to here, never printed.",
+   "proof": "receipt ACK-8E30495B9B4905F3; crosswalk.to/p/ook434; this commit"
   }
  ]
 }

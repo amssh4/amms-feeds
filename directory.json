@@ -1440,8 +1440,8 @@
    "url": "https://outlook.live.com/mail/",
    "status": "live",
    "owner": "Muse",
-   "access": "the book Outlook account (address restricted - see institution log) — الدخول من حساب Muse المربوط",
-   "handle": "the book Outlook account (address restricted - see institution log)",
+   "access": "restricted - details in the private institution log",
+   "handle": "restricted - see institution log",
    "note": "عناوين فرعية +helpy/+cue/+clickpick/+spine للفرز",
    "verified": "2026-12-26",
    "checked": {
@@ -1458,7 +1458,7 @@
    "status": "live",
    "owner": "Helpy",
    "access": "حساب Helpy التشغيلي",
-   "handle": "the coordination Google account (address restricted - see institution log)",
+   "handle": "restricted - see institution log",
    "note": "",
    "verified": "2026-12-26",
    "checked": {

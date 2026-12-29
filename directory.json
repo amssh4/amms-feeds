@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29 06:51 Cairo",
- "count": 176,
+ "generated": "2026-12-29 12:11 Cairo",
+ "count": 177,
  "companies": [
   {
    "company": "AMMS Holding",
@@ -60,8 +60,8 @@
   {
    "company": "Click & Pick",
    "entries": 17,
-   "live": 16,
-   "other": 1,
+   "live": 8,
+   "other": 9,
    "hosts": [
     "affiliate-program.amazon.com",
     "affiliate-program.amazon.eg",
@@ -242,6 +242,15 @@
    "other": 0,
    "hosts": [
     "luqman-consulting-institute.vercel.app"
+   ]
+  },
+  {
+   "company": "Waslna",
+   "entries": 1,
+   "live": 1,
+   "other": 0,
+   "hosts": [
+    "waslna-amms.vercel.app"
    ]
   }
  ],
@@ -430,13 +439,15 @@
    "name": "عينات تسليم Click & Pick",
    "company": "Click & Pick",
    "cat": "خدمات خارجية",
-   "url": "https://click-and-pick.vercel.app/samples.html",
-   "status": "live",
+   "url": "",
+   "status": "blocked",
    "owner": "Muse",
-   "access": "رابط عام — افتح مباشرة",
+   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-29",
+   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/samples.html",
+   "alternative": "https://click-and-pick.vercel.app/catalog.html"
   },
   {
    "name": "عينات تسليم AMMS Services",
@@ -454,85 +465,99 @@
    "name": "Checklist تسريب القوائم — Lead Magnet",
    "company": "Click & Pick",
    "cat": "تسويق",
-   "url": "https://click-and-pick.vercel.app/checklist.html",
-   "status": "live",
+   "url": "",
+   "status": "blocked",
    "owner": "Muse",
-   "access": "رابط عام — افتح مباشرة",
+   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-29",
+   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/checklist.html",
+   "alternative": "https://click-and-pick.vercel.app/catalog.html"
   },
   {
    "name": "دليل تدقيق قوائم المنتجات الرقمية",
    "company": "Click & Pick",
    "cat": "محتوى SEO",
-   "url": "https://click-and-pick.vercel.app/digital-product-listing-audit.html",
-   "status": "live",
+   "url": "",
+   "status": "blocked",
    "owner": "Muse",
-   "access": "رابط عام — افتح مباشرة",
+   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-29",
+   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/digital-product-listing-audit.html",
+   "alternative": "https://click-and-pick.vercel.app/catalog.html"
   },
   {
    "name": "دليل Etsy: مشاهدات بلا نقرات",
    "company": "Click & Pick",
    "cat": "محتوى SEO",
-   "url": "https://click-and-pick.vercel.app/etsy-listing-views-no-clicks.html",
-   "status": "live",
+   "url": "",
+   "status": "blocked",
    "owner": "Muse",
-   "access": "رابط عام — افتح مباشرة",
+   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-29",
+   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/etsy-listing-views-no-clicks.html",
+   "alternative": "https://click-and-pick.vercel.app/catalog.html"
   },
   {
    "name": "دليل تحويل صفحات Gumroad",
    "company": "Click & Pick",
    "cat": "محتوى SEO",
-   "url": "https://click-and-pick.vercel.app/gumroad-product-page-conversion.html",
-   "status": "live",
+   "url": "",
+   "status": "blocked",
    "owner": "Muse",
-   "access": "رابط عام — افتح مباشرة",
+   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-29",
+   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/gumroad-product-page-conversion.html",
+   "alternative": "https://click-and-pick.vercel.app/catalog.html"
   },
   {
    "name": "دليل تسويق متجر Payhip",
    "company": "Click & Pick",
    "cat": "محتوى SEO",
-   "url": "https://click-and-pick.vercel.app/payhip-store-marketing.html",
-   "status": "live",
+   "url": "",
+   "status": "blocked",
    "owner": "Muse",
-   "access": "رابط عام — افتح مباشرة",
+   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-29",
+   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/payhip-store-marketing.html",
+   "alternative": "https://click-and-pick.vercel.app/catalog.html"
   },
   {
    "name": "دليل Pinterest للمنتجات الرقمية",
    "company": "Click & Pick",
    "cat": "محتوى SEO",
-   "url": "https://click-and-pick.vercel.app/pinterest-marketing-digital-products.html",
-   "status": "live",
+   "url": "",
+   "status": "blocked",
    "owner": "Muse",
-   "access": "رابط عام — افتح مباشرة",
+   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-29",
+   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/pinterest-marketing-digital-products.html",
+   "alternative": "https://click-and-pick.vercel.app/catalog.html"
   },
   {
    "name": "دليل البيع بلا تقييمات",
    "company": "Click & Pick",
    "cat": "محتوى SEO",
-   "url": "https://click-and-pick.vercel.app/sell-digital-products-no-reviews.html",
-   "status": "live",
+   "url": "",
+   "status": "blocked",
    "owner": "Muse",
-   "access": "رابط عام — افتح مباشرة",
+   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
    "handle": "",
    "note": "",
-   "verified": "2026-12-26"
+   "verified": "2026-12-29",
+   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/sell-digital-products-no-reviews.html",
+   "alternative": "https://click-and-pick.vercel.app/catalog.html"
   },
   {
    "name": "AMMS Flagship Products — المنتجات الرائدة",
@@ -2384,6 +2409,18 @@
    "handle": "",
    "note": "موافقة على مرحلتين: شبكة PartnerStack ثم كل برنامج لوحده؛ حد سحب $5 بعد الرسوم PayPal/Stripe/تحويل؛ Tier1: Zapier وKit وWebflow وElevenLabs وDescript وClickUp وmonday وSurfer وBrevo وLeadpages؛ الدفع والضريبة خطوات أحمد",
    "verified": "2026-12-26"
+  },
+  {
+   "name": "Waslna | وصلنا — التواصل الداخلي AMMS",
+   "company": "Waslna",
+   "cat": "مواقع الشركات",
+   "url": "https://waslna-amms.vercel.app",
+   "status": "live",
+   "owner": "معاوني",
+   "access": "رابط عام — افتح مباشرة (بوابة وصلنا؛ الـRelay الداخلي: wsln-waslna-amms-internal-communications-2)",
+   "handle": "",
+   "note": "ذراع 18 — التواصل الداخلي للمؤسسة (ISS-016: أُضيف 2026-12-29)",
+   "verified": "2026-12-29"
   }
  ]
 }

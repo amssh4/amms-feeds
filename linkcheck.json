@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 20:05 Cairo",
+ "generated": "2026-12-30 07:34 Cairo",
  "checked": 138,
  "ok": 120,
  "blocked": 13,
@@ -281,7 +281,7 @@
    "url": "https://dnsdoctor.com/",
    "status": 0,
    "ok": false,
-   "state": "unreachable"
+   "state": "dead"
   },
   {
    "url": "https://elevenlabs.io/",
@@ -557,7 +557,7 @@
    "url": "https://outlook.live.com/mail/",
    "status": 417,
    "ok": false,
-   "state": "error"
+   "state": "dead"
   },
   {
    "url": "https://payhip.com/GenSoluation",
@@ -599,7 +599,7 @@
    "url": "https://rankify.com/",
    "status": 0,
    "ok": false,
-   "state": "unreachable"
+   "state": "dead"
   },
   {
    "url": "https://replit.com/",
@@ -623,7 +623,7 @@
    "url": "https://runwayml.com/",
    "status": 308,
    "ok": false,
-   "state": "error"
+   "state": "dead"
   },
   {
    "url": "https://siteship.com/",

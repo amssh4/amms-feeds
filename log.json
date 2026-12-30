@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 07:34 Cairo",
+ "generated": "2026-12-30 07:44 Cairo",
  "count": 41,
  "entries": [
   {
@@ -266,7 +266,7 @@
    "time": "20:10",
    "team": "Helpy / IT (AMMS Holding)",
    "what": "20:00 deadline test PASSED on the corrected criterion, signed out, no cache: the eight Click & Pick pages all 200 with content; directory.json and linkcheck.json from one build (2026-12-29 20:05 Cairo), every one of the 138 unique URLs has a linkcheck row, 120 ok / 13 blocked / 5 dead; Waslna row present in the directory and https://waslna-amms.vercel.app 200. The 20:01 FAIL was the monitoring artefact recorded above, not a Waslna defect.",
-   "proof": "feeds commit fdd2c27 plus this commit; live reads 2026-12-29 20:01 and 20:08 Cairo"
+   "proof": "feeds commit 18c00ba plus this commit; live reads 2026-12-29 20:01 and 20:08 Cairo"
   },
   {
    "date": "2026-12-29",
@@ -286,8 +286,15 @@
    "date": "2026-12-30",
    "time": "07:34",
    "team": "Helpy / IT (AMMS Holding)",
-   "what": "Daily feed build, one run, one commit 34f5d0b. 138 unique URLs in directory.json checked signed out: 120 live, 13 blocked (401/403/429), 5 dead. directory.json and linkcheck.json carry the same stamp 2026-12-30 07:34 Cairo and the same criterion: every unique URL has a linkcheck row. The Waslna row now says the record is switched off rather than degraded: its page answers 200 while Vercel Blob storage is suspended, so writes return stored:false and reads 403. The public files carry no mailbox of Ahmed's: a grep for the account handle and the two mail domains returned 0 hits before commit. Two older log rows (2026-12-28) named a mailbox of his in this public file; both were redacted in this same commit.",
-   "proof": "https://amssh4.github.io/amms-feeds/directory.json, https://amssh4.github.io/amms-feeds/linkcheck.json, commit 34f5d0b in amssh4/amms-feeds"
+   "what": "Daily feed build, one run, one commit e5f399e. 138 unique URLs in directory.json checked signed out: 120 live, 13 blocked (401/403/429), 5 dead. directory.json and linkcheck.json carry the same stamp 2026-12-30 07:34 Cairo and the same criterion: every unique URL has a linkcheck row. The Waslna row now says the record is switched off rather than degraded: its page answers 200 while Vercel Blob storage is suspended, so writes return stored:false and reads 403. The public files carry no mailbox of Ahmed's: a grep for the account handle and the two mail domains returned 0 hits before commit. Two older log rows (2026-12-28) named a mailbox of his in this public file; both were redacted in this same commit.",
+   "proof": "https://amssh4.github.io/amms-feeds/directory.json, https://amssh4.github.io/amms-feeds/linkcheck.json, commit e5f399e in amssh4/amms-feeds"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "07:43",
+   "team": "Helpy / IT (AMMS Holding)",
+   "what": "History rewrite on Ahmed's own word (app chat 07:38:56, 'تمام' to a temporary GitHub key that was revoked the same minute). amms-feeds: all 9 commits rewritten, every commit checked, 0 remaining occurrences of his addresses. Force-pushed; HEAD is now bb28abe. mdw: 3 commits rewritten and force-pushed, HEAD dc6f13c, 0 remaining. planner and genz-solutions were swept and are clean, no rewrite needed. institution-log carries his addresses in 495 commit-file pairs across 69 commits and was NOT rewritten - it is the institution's record and that decision is Main's. The temporary fine-grained key was scoped to five repos, contents write only, created 07:41 and deleted 07:43; it returns 401 after deletion. Limit of the fix, stated plainly: GitHub still serves the old commits by their hashes after a force-push, so c11f3d6 and the rest still return the old file with the address until GitHub purges unreachable objects. This row's own commit references were updated to the new hashes in the same commit.",
+   "proof": "HEAD bb28abe31562e8da7d8298846e66a0fe74f20a63 (amms-feeds), HEAD dc6f13cabe2c77a08b02b2ddd587f3a554f73378 (mdw), token deleted 07:43 Cairo"
   }
  ]
 }

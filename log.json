@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29 23:31 Cairo",
- "count": 40,
+ "generated": "2026-12-30 07:34 Cairo",
+ "count": 41,
  "entries": [
   {
    "date": "2026-12-28",
@@ -281,6 +281,13 @@
    "team": "Helpy / IT (AMMS Holding)",
    "what": "PULSE-0028 acknowledged from inside Waslna itself, member AGT-002, 23:25:19 Cairo. Server receipt ACK-8E30495B9B4905F3, stored in private Vercel Blob at records/ack/2026-12-29/ACK-8E30495B9B4905F3.json, and the row was re-read from live state after writing. The 23:20 attested relay on the board was superseded by this; crosswalk #ook434 carries the receipt. Access came from the Waslna code Ahmed issued at 23:24 - referred to here, never printed.",
    "proof": "receipt ACK-8E30495B9B4905F3; crosswalk.to/p/ook434; this commit"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "07:34",
+   "team": "Helpy / IT (AMMS Holding)",
+   "what": "Daily feed build, one run, one commit 34f5d0b. 138 unique URLs in directory.json checked signed out: 120 live, 13 blocked (401/403/429), 5 dead. directory.json and linkcheck.json carry the same stamp 2026-12-30 07:34 Cairo and the same criterion: every unique URL has a linkcheck row. The Waslna row now says the record is switched off rather than degraded: its page answers 200 while Vercel Blob storage is suspended, so writes return stored:false and reads 403. The public files carry no mailbox of Ahmed's: a grep for the account handle and the two mail domains returned 0 hits before commit. Two older log rows (2026-12-28) named a mailbox of his in this public file; both were redacted in this same commit.",
+   "proof": "https://amssh4.github.io/amms-feeds/directory.json, https://amssh4.github.io/amms-feeds/linkcheck.json, commit 34f5d0b in amssh4/amms-feeds"
   }
  ]
 }

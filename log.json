@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30 07:44 Cairo",
- "count": 41,
+ "generated": "2026-12-31 07:40 Cairo",
+ "count": 43,
  "entries": [
   {
    "date": "2026-12-28",
@@ -295,6 +295,13 @@
    "team": "Helpy / IT (AMMS Holding)",
    "what": "History rewrite on Ahmed's own word (app chat 07:38:56, 'تمام' to a temporary GitHub key that was revoked the same minute). amms-feeds: all 9 commits rewritten, every commit checked, 0 remaining occurrences of his addresses. Force-pushed; HEAD is now bb28abe. mdw: 3 commits rewritten and force-pushed, HEAD dc6f13c, 0 remaining. planner and genz-solutions were swept and are clean, no rewrite needed. institution-log carries his addresses in 495 commit-file pairs across 69 commits and was NOT rewritten - it is the institution's record and that decision is Main's. The temporary fine-grained key was scoped to five repos, contents write only, created 07:41 and deleted 07:43; it returns 401 after deletion. Limit of the fix, stated plainly: GitHub still serves the old commits by their hashes after a force-push, so c11f3d6 and the rest still return the old file with the address until GitHub purges unreachable objects. This row's own commit references were updated to the new hashes in the same commit.",
    "proof": "HEAD bb28abe31562e8da7d8298846e66a0fe74f20a63 (amms-feeds), HEAD dc6f13cabe2c77a08b02b2ddd587f3a554f73378 (mdw), token deleted 07:43 Cairo"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "07:40",
+   "team": "Helpy / IT (AMMS Holding)",
+   "what": "Daily feed build, one run: 138 unique URLs checked live and signed out (119 live, 15 blocked, 4 dead), directory.json rebuilt with a checked block on all 177 entries and linkcheck.json rebuilt from the same run, same stamp 2026-12-31 07:39 Cairo. Privacy pass: one row field scrubbed to 'restricted - see institution log', no mailbox left in the public file. Waslna row unchanged: page opens, record still switched off.",
+   "proof": "Commit 'Daily build 2026-12-31 07:39 Cairo — directory + linkcheck from one run' on amssh4/amms-feeds (both files in one commit); live https://amssh4.github.io/amms-feeds/directory.json generated 2026-12-31 07:39 Cairo."
   }
  ]
 }

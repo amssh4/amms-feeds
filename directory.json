@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 07:34 Cairo",
+ "generated": "2026-12-31 07:39 Cairo",
  "count": 177,
  "companies": [
   {
@@ -40,8 +40,8 @@
   {
    "company": "MDW",
    "entries": 28,
-   "live": 26,
-   "other": 2,
+   "live": 24,
+   "other": 4,
    "hosts": [
     "amms-flagship-products.vercel.app",
     "genz-calm-focus.vercel.app",
@@ -74,8 +74,8 @@
   {
    "company": "OTIS",
    "entries": 37,
-   "live": 29,
-   "other": 8,
+   "live": 30,
+   "other": 7,
    "hosts": [
     "ahrefs.com",
     "amms-automation-evidence-amms6.vercel.app",
@@ -267,7 +267,7 @@
    "note": "الموقع الـCore للشركة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -284,7 +284,7 @@
    "note": "منتجات وخدمات ومشاريع الشركة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -301,7 +301,7 @@
    "note": "الموقع الـCore للشركة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -318,7 +318,7 @@
    "note": "منتجات وخدمات ومشاريع الشركة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -335,7 +335,7 @@
    "note": "الموقع الـCore للشركة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -352,7 +352,7 @@
    "note": "منتجات وخدمات ومشاريع الشركة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -369,7 +369,7 @@
    "note": "الموقع الـCore للشركة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -386,7 +386,7 @@
    "note": "منتجات وخدمات ومشاريع الشركة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -403,7 +403,7 @@
    "note": "الموقع الـCore للشركة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -420,7 +420,7 @@
    "note": "منتجات وخدمات ومشاريع الشركة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -437,7 +437,7 @@
    "note": "الموقع الـCore للشركة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -454,7 +454,7 @@
    "note": "منتجات وخدمات ومشاريع الشركة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -471,7 +471,7 @@
    "note": "الموقع الـCore للشركة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -488,7 +488,7 @@
    "note": "منتجات وخدمات ومشاريع الشركة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -505,7 +505,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -524,9 +524,9 @@
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/samples.html",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -541,7 +541,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -560,9 +560,9 @@
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/checklist.html",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -579,9 +579,9 @@
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/digital-product-listing-audit.html",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -598,9 +598,9 @@
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/etsy-listing-views-no-clicks.html",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -617,9 +617,9 @@
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/gumroad-product-page-conversion.html",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -636,9 +636,9 @@
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/payhip-store-marketing.html",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -655,9 +655,9 @@
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/pinterest-marketing-digital-products.html",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -674,9 +674,9 @@
    "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/sell-digital-products-no-reviews.html",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -691,7 +691,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -708,7 +708,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -725,7 +725,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -742,7 +742,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -759,7 +759,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -776,7 +776,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -793,7 +793,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -810,7 +810,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -827,7 +827,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -844,7 +844,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -861,7 +861,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -878,7 +878,7 @@
    "note": "ينشر بعد QC 85+ ورفع الملفات",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -895,7 +895,7 @@
    "note": "ينشر بعد QC 85+ ورفع الملفات",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -912,7 +912,7 @@
    "note": "ينشر بعد QC 85+ ورفع الملفات",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -929,7 +929,7 @@
    "note": "ينشر بعد QC 85+ ورفع الملفات",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -946,7 +946,7 @@
    "note": "ينشر بعد QC 85+ ورفع الملفات",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -963,7 +963,7 @@
    "note": "ينشر بعد QC 85+ ورفع الملفات",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -980,7 +980,7 @@
    "note": "ينشر بعد QC 85+ ورفع الملفات",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -997,7 +997,7 @@
    "note": "noindex لحد أول بيعة أو دومين مخصص",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 403,
     "state": "blocked"
    }
@@ -1014,7 +1014,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 403,
     "state": "blocked"
    }
@@ -1031,9 +1031,9 @@
    "note": "PayPal USD مربوط، Stripe غير مربوط",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
-    "status": 200,
-    "state": "live"
+    "date": "2026-12-31",
+    "status": 403,
+    "state": "blocked"
    }
   },
   {
@@ -1048,7 +1048,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1065,9 +1065,9 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
-    "status": 200,
-    "state": "live"
+    "date": "2026-12-31",
+    "status": 429,
+    "state": "blocked"
    }
   },
   {
@@ -1082,7 +1082,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1099,7 +1099,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1116,7 +1116,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1133,7 +1133,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1150,7 +1150,7 @@
    "note": "",
    "verified": "2026-12-26 (منشور؛ فحص curl لم يصل)",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1167,7 +1167,7 @@
    "note": "تنبيهات فقط؛ Helpy ليس له Telegram",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1187,7 +1187,7 @@
    "alternative": "الفرز وكتابة العروض شغالين داخليًا من SHORTLIST وPROPOSALS-PREMIUM؛ لا تقديم ولا صرف",
    "ahmed_step": "قرار واحد عند اختيار فرصة: اعتماد التقديم وشراء Connects إن لزم وإدخال الهوية/الضريبة/الدفع بنفسه",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 403,
     "state": "blocked"
    }
@@ -1207,7 +1207,7 @@
    "alternative": "الفرز والعروض الجاهزة شغالة داخليًا من SHORTLIST وPROPOSALS-PREMIUM؛ لا عروض مقدمة",
    "ahmed_step": "اعتماد عرض محدد وأي صرف/تعاقد عند اختياره",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1224,7 +1224,7 @@
    "note": "تخزين دائم خاص؛ العام أعداد فقط",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1241,7 +1241,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1258,7 +1258,7 @@
    "note": "لوحة داخلية noindex",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1275,7 +1275,7 @@
    "note": "3,750 موظف وكيل، 97 قيادي",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1292,7 +1292,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1309,7 +1309,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1326,7 +1326,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1343,7 +1343,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1360,7 +1360,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 404,
     "state": "dead"
    }
@@ -1377,7 +1377,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1394,7 +1394,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1411,7 +1411,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1428,7 +1428,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1445,7 +1445,7 @@
    "note": "عناوين فرعية +helpy/+cue/+clickpick/+spine للفرز",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 417,
     "state": "dead"
    }
@@ -1462,7 +1462,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1475,11 +1475,11 @@
    "status": "live",
    "owner": "Helpy",
    "access": "رابط عام — افتح مباشرة",
-   "handle": "genzsolutions@mailfence.com",
+   "handle": "restricted - see institution log",
    "note": "صندوق التشغيل المؤقت المعتمد",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1496,7 +1496,7 @@
    "note": "Manus وMihrab وScorecard",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1513,7 +1513,7 @@
    "note": "كل مواقع AMMS",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1530,7 +1530,7 @@
    "note": "تشغيل ووثائق",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1547,7 +1547,7 @@
    "note": "مهام ومشاريع",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1564,7 +1564,7 @@
    "note": "قضايا؛ طريق Comma المقترح",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1581,7 +1581,7 @@
    "note": "OpenClaw Actions",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1598,7 +1598,7 @@
    "note": "تصميم واجهات",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1615,7 +1615,7 @@
    "note": "سوشيال ومنتجات",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 403,
     "state": "blocked"
    }
@@ -1632,7 +1632,7 @@
    "note": "مربوط، استغلال أقل",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 403,
     "state": "blocked"
    }
@@ -1649,7 +1649,7 @@
    "note": "نشرة وLeads",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1666,7 +1666,7 @@
    "note": "متجر GENz",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1683,7 +1683,7 @@
    "note": "Leads وCRM",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1700,7 +1700,7 @@
    "note": "متجر مستقبلي",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1717,7 +1717,7 @@
    "note": "حملات",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1734,7 +1734,7 @@
    "note": "DNS ودومين مستقبلي",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1751,7 +1751,7 @@
    "note": "مونتاج فيديو",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1768,9 +1768,9 @@
    "note": "فيديو AI",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
-    "status": 308,
-    "state": "dead"
+    "date": "2026-12-31",
+    "status": 200,
+    "state": "live"
    }
   },
   {
@@ -1785,7 +1785,7 @@
    "note": "بحث قنوات وكلمات",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1802,7 +1802,7 @@
    "note": "بحث وروابط",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1819,7 +1819,7 @@
    "note": "فحص SPF/DKIM/DMARC",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 0,
     "state": "dead"
    }
@@ -1836,7 +1836,7 @@
    "note": "مهام",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1853,7 +1853,7 @@
    "note": "مربوط بلا حسابات سوشيال مرتبطة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1870,7 +1870,7 @@
    "note": "تطبيقات ويب",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 403,
     "state": "blocked"
    }
@@ -1887,7 +1887,7 @@
    "note": "كود وتطبيقات",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1904,8 +1904,8 @@
    "note": "درجات SEO",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
-    "status": 0,
+    "date": "2026-12-31",
+    "status": 301,
     "state": "dead"
    }
   },
@@ -1921,7 +1921,7 @@
    "note": "نماذج وبوب أب",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1938,7 +1938,7 @@
    "note": "مواقع بيزنس",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 403,
     "state": "blocked"
    }
@@ -1955,7 +1955,7 @@
    "note": "وكلاء صوت",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1972,7 +1972,7 @@
    "note": "نماذج AI",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -1989,7 +1989,7 @@
    "note": "جدولة Mihrab X",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2006,7 +2006,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2023,7 +2023,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2040,9 +2040,9 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -2060,9 +2060,9 @@
    "alternative": "Antigravity وClaude وOpenClaw وGemini وManus يغطون مهامه؛ لا اعتماد على Grok",
    "ahmed_step": "لا خطوة؛ إعادة تشغيله فقط لو ظهر طريق مجاني مثبت أو اعتمد أحمد صرفًا",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -2077,7 +2077,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 404,
     "state": "dead"
    }
@@ -2094,7 +2094,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2111,9 +2111,9 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -2131,7 +2131,7 @@
    "alternative": "مهامه تنفذ ببديل مباشر/احتياطي مع وسمه بديلًا لا Cue نفسه؛ bootstrap البريد مزروع وينتظر ACK",
    "ahmed_step": "لا خطوة؛ لا يسمى مباشرًا قبل ACK فعلي",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2148,7 +2148,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2165,7 +2165,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 403,
     "state": "blocked"
    }
@@ -2185,7 +2185,7 @@
    "alternative": "Pixelo يستخدم Runway وCanva وDescript وأصول فيديو AMMS الحالية بلا صرف",
    "ahmed_step": "قرار دفع فقط لو أراد Starter/API بعد إيراد؛ غير مطلوب الآن",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2202,7 +2202,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2219,9 +2219,9 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -2236,7 +2236,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2256,7 +2256,7 @@
    "alternative": "Antigravity وClaude وGemini وManus وOpenClaw يغطون التنفيذ المستقل",
    "ahmed_step": "لا خطوة؛ مدفوع مستقبلًا فقط بقرار صرف",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 403,
     "state": "blocked"
    }
@@ -2276,7 +2276,7 @@
    "alternative": "بحث Muse وGemini وAhrefs/Rankify وManus يغطون البحث والتحقق",
    "ahmed_step": "لا خطوة؛ مدفوع مستقبلًا فقط بقرار صرف",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 403,
     "state": "blocked"
    }
@@ -2293,7 +2293,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2310,7 +2310,7 @@
    "note": "",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2327,9 +2327,9 @@
    "note": "لا حساب براند بعد",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -2344,9 +2344,9 @@
    "note": "لا قناة بعد",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -2361,9 +2361,9 @@
    "note": "لا حساب بعد؛ ممنوع إعلانات في مجتمعات PT",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -2378,9 +2378,9 @@
    "note": "التحقق عند Helpy",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -2395,9 +2395,9 @@
    "note": "روابط نشر مستحقة من Helpy",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -2412,9 +2412,9 @@
    "note": "Pins مدعاة بلا روابط متحقق منها",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -2429,9 +2429,9 @@
    "note": "إجابات مدعاة بلا روابط متحقق منها",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -2449,9 +2449,9 @@
    "alternative": "مواقع Click & Pick وMDW وBeehiiv وInstagram GENz قنوات B2B/محتوى شغالة ومتحقق منها",
    "ahmed_step": "لا خطوة الآن؛ إعادة فتح LinkedIn فقط بقراره وحساب براند مستقل يدخل بياناته بنفسه",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -2469,9 +2469,9 @@
    "alternative": "Mihrab X @mihrably0 بأتمتة Zapier+Buffer وموقع Mihrab شغالان ومتحقق منهما",
    "ahmed_step": "لا خطوة الآن؛ تقييم امتثال 2026-12-27، وأي إنشاء/تحقق براند بقراره وبياناته",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -2486,9 +2486,9 @@
    "note": "$11.90/سنة مستقبلًا بعد الإيراد",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-29",
-    "status": null,
-    "state": "no-address"
+    "date": "2026-12-31",
+    "status": 0,
+    "state": "dead"
    }
   },
   {
@@ -2503,7 +2503,7 @@
    "note": "OTIS/HG Lens: Lambda/Bedrock/S3؛ خطر فواتير بعد الكريديت",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2520,7 +2520,7 @@
    "note": "برنامج US لا مصر؛ المراجعة بعد مبيعات مؤهلة؛ مهلة 180 يوم حتى ~2027-06-24 وإلا يُسحب الوصول؛ مصر مخططة منفصلة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2537,7 +2537,7 @@
    "note": "عمولة حتى 9%؛ Creators API بعد 10 مبيعات مشحونة/30 يوم؛ منفصل عن برنامج US ولم يُسجل بعد",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2554,7 +2554,7 @@
    "note": "كتب Spine/Orthopedic؛ royalties",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2571,7 +2571,7 @@
    "note": "رابط تتبع متحقق s.click.aliexpress.com/e/_c3gzUlj4 -> item 1005012750902833؛ دليل حي على Click & Pick؛ عمولة حتى 9%",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2588,7 +2588,7 @@
    "note": "إفصاح أفلييت + رابط تتبع متحقق",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2605,7 +2605,7 @@
    "note": "توزيع وانتشار وPR — منشور حي بالاسم المصحح WindWind. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2622,7 +2622,7 @@
    "note": "توزيع وانتشار وPR — منشور حي بالاسم المصحح WindWind. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2639,7 +2639,7 @@
    "note": "ذكاء إيرادات وقياس. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2656,7 +2656,7 @@
    "note": "ذكاء إيرادات وقياس. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2673,7 +2673,7 @@
    "note": "ميديا وتصميم وفيديو — منشور حي بالاسم المصحح Pixelo. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2690,7 +2690,7 @@
    "note": "ميديا وتصميم وفيديو — منشور حي بالاسم المصحح Pixelo. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2707,7 +2707,7 @@
    "note": "عملاء ودعم ومتابعة ليدز. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2724,7 +2724,7 @@
    "note": "عملاء ودعم ومتابعة ليدز. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2741,7 +2741,7 @@
    "note": "معرفة وسجل وروابط. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2758,7 +2758,7 @@
    "note": "معرفة وسجل وروابط. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2775,7 +2775,7 @@
    "note": "مواهب ووكلاء وفرق. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2792,7 +2792,7 @@
    "note": "مواهب ووكلاء وفرق. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2809,7 +2809,7 @@
    "note": "قانون وامتثال وحقوق نشر. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2826,7 +2826,7 @@
    "note": "قانون وامتثال وحقوق نشر. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2843,7 +2843,7 @@
    "note": "ترجمة وتوطين. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2860,7 +2860,7 @@
    "note": "ترجمة وتوطين. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2877,7 +2877,7 @@
    "note": "مشتريات وأدوات وشركاء. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2894,7 +2894,7 @@
    "note": "مشتريات وأدوات وشركاء. الاسم الحالي المعتمد؛ الرابط الحي الحالي قبل إعادة نشر الاسم الجديد. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2911,7 +2911,7 @@
    "note": "live ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2928,7 +2928,7 @@
    "note": "ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17). الرابط الحالي حي بالاسم السابق؛ إعادة نشر الاسم الجديد بعد حد النشر.",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2945,7 +2945,7 @@
    "note": "ميديا وتصميم وفيديو — منشور حي بالاسم المصحح Pixelo. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2962,7 +2962,7 @@
    "note": "ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17). الرابط الحالي حي بالاسم السابق؛ إعادة نشر الاسم الجديد بعد حد النشر.",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2979,7 +2979,7 @@
    "note": "ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17). الرابط الحالي حي بالاسم السابق؛ إعادة نشر الاسم الجديد بعد حد النشر.",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -2996,7 +2996,7 @@
    "note": "ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17). الرابط الحالي حي بالاسم السابق؛ إعادة نشر الاسم الجديد بعد حد النشر.",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -3013,7 +3013,7 @@
    "note": "ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17). الرابط الحالي حي بالاسم السابق؛ إعادة نشر الاسم الجديد بعد حد النشر.",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -3030,7 +3030,7 @@
    "note": "live ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -3047,7 +3047,7 @@
    "note": "ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17). الرابط الحالي حي بالاسم السابق؛ إعادة نشر الاسم الجديد بعد حد النشر.",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -3064,7 +3064,7 @@
    "note": "ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17). الرابط الحالي حي بالاسم السابق؛ إعادة نشر الاسم الجديد بعد حد النشر.",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -3081,7 +3081,7 @@
    "note": "إدارة أعمال واستثمار ومالية مدمجة (Finance Ops). ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -3098,7 +3098,7 @@
    "note": "منتجات وخدمات ومشاريع الشركة. ذراع رسمية تحت AMMS Holding Group (16 ذراع + قابضة = 17).",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -3115,7 +3115,7 @@
    "note": "نشر Vercel واقف بحد اليوم 402؛ المصدر جاهز. المكافأة غير معروفة وشروطها في شاشة Muse الرسمية",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -3132,7 +3132,7 @@
    "note": "إفصاح إلزامي: إحنا على قائمة الانتظار، التسجيل مكان انتظار مش دخول فوري. Beehiiv مجدول 2026-12-27 20:00 القاهرة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -3149,7 +3149,7 @@
    "note": "رابط البروفايل العام لسه مطلوب من أحمد للتحقق؛ 10 عروض مجانية شهريًا، أفضل فرصة ترجمة عربي-إنجليزي مسودتها جاهزة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 403,
     "state": "blocked"
    }
@@ -3166,7 +3166,7 @@
    "note": "ذراع 17 للقابضة، متكامل مع Moneyly، الاسم اختاره أحمد 2026-12-26",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -3183,7 +3183,7 @@
    "note": "ذراع 17 للقابضة، متكامل مع Moneyly، الاسم اختاره أحمد 2026-12-26",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -3200,7 +3200,7 @@
    "note": "رابط البروفايل العام لسه مطلوب من أحمد؛ عمولة 0% والعميل يدفع $15/$29 في المجاني؛ أفضل فرصة Jiro Health مسودتها جاهزة",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -3217,7 +3217,7 @@
    "note": "رابط البروفايل العام لسه مطلوب من أحمد؛ بائع جديد = 4 Gigs، عمولة 20%، تعليق 14 يوم",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 403,
     "state": "blocked"
    }
@@ -3234,7 +3234,7 @@
    "note": "رابط البروفايل العام لسه مطلوب من أحمد؛ عضوية أساسية 15%، 10 عروض/30 يوم بحد عرض يوميًا؛ أفضل مسار ترجمة عربي-إنجليزي",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -3251,7 +3251,7 @@
    "note": "رابط البروفايل العام لسه مطلوب من أحمد؛ بائع جديد = 5 خدمات، عمولة 20%، تعليق 14 يوم عمل، سحب PayPal من $25؛ قبل النشر توثيق هوية حسوب + اختبار أساسيات خمسات",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -3268,7 +3268,7 @@
    "note": "رابط البروفايل العام لسه مطلوب من أحمد؛ بائع جديد = 5 خدمات، سحب بعد 8 أيام لفودافون/أورانج/اتصالات كاش أو PayPal؛ عمولة FAQ 20% خدمات/15% مشاريع مع احتمال مؤقتة 25% — تحقق داخل الحساب قبل التسعير",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
@@ -3285,7 +3285,7 @@
    "note": "موافقة على مرحلتين: شبكة PartnerStack ثم كل برنامج لوحده؛ حد سحب $5 بعد الرسوم PayPal/Stripe/تحويل؛ Tier1: Zapier وKit وWebflow وElevenLabs وDescript وClickUp وmonday وSurfer وBrevo وLeadpages؛ الدفع والضريبة خطوات أحمد",
    "verified": "2026-12-26",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 403,
     "state": "blocked"
    }
@@ -3302,12 +3302,12 @@
    "note": "ذراع 18 — التواصل الداخلي للمؤسسة (ISS-016: أُضيف 2026-12-29). الحالة 30 ديسمبر: السجل متوقف مش متدهور — تخزين Vercel Blob موقوف، الكتابة بترجع stored:false والقراءة 403. الصفحة بتفتح، لكن الشركة مش قادرة تحتفظ برسالة.",
    "verified": "2026-12-29",
    "checked": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": 200,
     "state": "live"
    }
   }
  ],
- "checked_live": 120,
+ "checked_live": 135,
  "note": "One build: directory and linkcheck come from the same run. Curated status (live/planned/alternative) is the plan; checked is what the URL answered on the build date."
 }

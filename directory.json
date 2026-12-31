@@ -517,17 +517,18 @@
    "url": "",
    "status": "blocked",
    "owner": "Muse",
-   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
+   "access": "العنوان المطبوع 404 — الصفحة موجودة على https://click-and-pick.vercel.app/samples.html (ISS-015 مصحح 2026-12-31)",
    "handle": "",
    "note": "",
    "verified": "2026-12-29",
-   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/samples.html",
+   "root_cause": "ISS-015 (مصحح 2026-12-31): الصفحة موجودة ولا تحتاج بناء. العنوان المطبوع كان على المضيف الخطأ وناقص الامتداد: https://amssh4.github.io/samples (404)، والصفحة الحقيقية: https://click-and-pick.vercel.app/samples.html (200). أُضيف تحويل على amssh4.github.io حتى يعمل العنوان المطبوع، والأصلح تصحيح العنوان نفسه حيث طُبع.",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
     "date": "2026-12-31",
     "status": 0,
     "state": "dead"
-   }
+   },
+   "root_cause_original": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/samples.html"
   },
   {
    "name": "عينات تسليم AMMS Services",
@@ -553,17 +554,18 @@
    "url": "",
    "status": "blocked",
    "owner": "Muse",
-   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
+   "access": "العنوان المطبوع 404 — الصفحة موجودة على https://click-and-pick.vercel.app/checklist.html (ISS-015 مصحح 2026-12-31)",
    "handle": "",
    "note": "",
    "verified": "2026-12-29",
-   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/checklist.html",
+   "root_cause": "ISS-015 (مصحح 2026-12-31): الصفحة موجودة ولا تحتاج بناء. العنوان المطبوع كان على المضيف الخطأ وناقص الامتداد: https://amssh4.github.io/checklist (404)، والصفحة الحقيقية: https://click-and-pick.vercel.app/checklist.html (200). أُضيف تحويل على amssh4.github.io حتى يعمل العنوان المطبوع، والأصلح تصحيح العنوان نفسه حيث طُبع.",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
     "date": "2026-12-31",
     "status": 0,
     "state": "dead"
-   }
+   },
+   "root_cause_original": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/checklist.html"
   },
   {
    "name": "دليل تدقيق قوائم المنتجات الرقمية",
@@ -572,17 +574,18 @@
    "url": "",
    "status": "blocked",
    "owner": "Muse",
-   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
+   "access": "العنوان المطبوع 404 — الصفحة موجودة على https://click-and-pick.vercel.app/digital-product-listing-audit.html (ISS-015 مصحح 2026-12-31)",
    "handle": "",
    "note": "",
    "verified": "2026-12-29",
-   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/digital-product-listing-audit.html",
+   "root_cause": "ISS-015 (مصحح 2026-12-31): الصفحة موجودة ولا تحتاج بناء. العنوان المطبوع كان على المضيف الخطأ وناقص الامتداد: https://amssh4.github.io/digital-product-listing-audit (404)، والصفحة الحقيقية: https://click-and-pick.vercel.app/digital-product-listing-audit.html (200). أُضيف تحويل على amssh4.github.io حتى يعمل العنوان المطبوع، والأصلح تصحيح العنوان نفسه حيث طُبع.",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
     "date": "2026-12-31",
     "status": 0,
     "state": "dead"
-   }
+   },
+   "root_cause_original": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/digital-product-listing-audit.html"
   },
   {
    "name": "دليل Etsy: مشاهدات بلا نقرات",
@@ -591,17 +594,18 @@
    "url": "",
    "status": "blocked",
    "owner": "Muse",
-   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
+   "access": "العنوان المطبوع 404 — الصفحة موجودة على https://click-and-pick.vercel.app/etsy-listing-views-no-clicks.html (ISS-015 مصحح 2026-12-31)",
    "handle": "",
    "note": "",
    "verified": "2026-12-29",
-   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/etsy-listing-views-no-clicks.html",
+   "root_cause": "ISS-015 (مصحح 2026-12-31): الصفحة موجودة ولا تحتاج بناء. العنوان المطبوع كان على المضيف الخطأ وناقص الامتداد: https://amssh4.github.io/etsy-listing-views-no-clicks (404)، والصفحة الحقيقية: https://click-and-pick.vercel.app/etsy-listing-views-no-clicks.html (200). أُضيف تحويل على amssh4.github.io حتى يعمل العنوان المطبوع، والأصلح تصحيح العنوان نفسه حيث طُبع.",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
     "date": "2026-12-31",
     "status": 0,
     "state": "dead"
-   }
+   },
+   "root_cause_original": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/etsy-listing-views-no-clicks.html"
   },
   {
    "name": "دليل تحويل صفحات Gumroad",
@@ -610,17 +614,18 @@
    "url": "",
    "status": "blocked",
    "owner": "Muse",
-   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
+   "access": "العنوان المطبوع 404 — الصفحة موجودة على https://click-and-pick.vercel.app/gumroad-product-page-conversion.html (ISS-015 مصحح 2026-12-31)",
    "handle": "",
    "note": "",
    "verified": "2026-12-29",
-   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/gumroad-product-page-conversion.html",
+   "root_cause": "ISS-015 (مصحح 2026-12-31): الصفحة موجودة ولا تحتاج بناء. العنوان المطبوع كان على المضيف الخطأ وناقص الامتداد: https://amssh4.github.io/gumroad-product-page-conversion (404)، والصفحة الحقيقية: https://click-and-pick.vercel.app/gumroad-product-page-conversion.html (200). أُضيف تحويل على amssh4.github.io حتى يعمل العنوان المطبوع، والأصلح تصحيح العنوان نفسه حيث طُبع.",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
     "date": "2026-12-31",
     "status": 0,
     "state": "dead"
-   }
+   },
+   "root_cause_original": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/gumroad-product-page-conversion.html"
   },
   {
    "name": "دليل تسويق متجر Payhip",
@@ -629,17 +634,18 @@
    "url": "",
    "status": "blocked",
    "owner": "Muse",
-   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
+   "access": "العنوان المطبوع 404 — الصفحة موجودة على https://click-and-pick.vercel.app/payhip-store-marketing.html (ISS-015 مصحح 2026-12-31)",
    "handle": "",
    "note": "",
    "verified": "2026-12-29",
-   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/payhip-store-marketing.html",
+   "root_cause": "ISS-015 (مصحح 2026-12-31): الصفحة موجودة ولا تحتاج بناء. العنوان المطبوع كان على المضيف الخطأ وناقص الامتداد: https://amssh4.github.io/payhip-store-marketing (404)، والصفحة الحقيقية: https://click-and-pick.vercel.app/payhip-store-marketing.html (200). أُضيف تحويل على amssh4.github.io حتى يعمل العنوان المطبوع، والأصلح تصحيح العنوان نفسه حيث طُبع.",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
     "date": "2026-12-31",
     "status": 0,
     "state": "dead"
-   }
+   },
+   "root_cause_original": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/payhip-store-marketing.html"
   },
   {
    "name": "دليل Pinterest للمنتجات الرقمية",
@@ -648,17 +654,18 @@
    "url": "",
    "status": "blocked",
    "owner": "Muse",
-   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
+   "access": "العنوان المطبوع 404 — الصفحة موجودة على https://click-and-pick.vercel.app/pinterest-marketing-digital-products.html (ISS-015 مصحح 2026-12-31)",
    "handle": "",
    "note": "",
    "verified": "2026-12-29",
-   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/pinterest-marketing-digital-products.html",
+   "root_cause": "ISS-015 (مصحح 2026-12-31): الصفحة موجودة ولا تحتاج بناء. العنوان المطبوع كان على المضيف الخطأ وناقص الامتداد: https://amssh4.github.io/pinterest-marketing-digital-products (404)، والصفحة الحقيقية: https://click-and-pick.vercel.app/pinterest-marketing-digital-products.html (200). أُضيف تحويل على amssh4.github.io حتى يعمل العنوان المطبوع، والأصلح تصحيح العنوان نفسه حيث طُبع.",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
     "date": "2026-12-31",
     "status": 0,
     "state": "dead"
-   }
+   },
+   "root_cause_original": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/pinterest-marketing-digital-products.html"
   },
   {
    "name": "دليل البيع بلا تقييمات",
@@ -667,17 +674,18 @@
    "url": "",
    "status": "blocked",
    "owner": "Muse",
-   "access": "لا رابط شغال — الصفحة مفقودة (ISS-015)",
+   "access": "العنوان المطبوع 404 — الصفحة موجودة على https://click-and-pick.vercel.app/sell-digital-products-no-reviews.html (ISS-015 مصحح 2026-12-31)",
    "handle": "",
    "note": "",
    "verified": "2026-12-29",
-   "root_cause": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/sell-digital-products-no-reviews.html",
+   "root_cause": "ISS-015 (مصحح 2026-12-31): الصفحة موجودة ولا تحتاج بناء. العنوان المطبوع كان على المضيف الخطأ وناقص الامتداد: https://amssh4.github.io/sell-digital-products-no-reviews (404)، والصفحة الحقيقية: https://click-and-pick.vercel.app/sell-digital-products-no-reviews.html (200). أُضيف تحويل على amssh4.github.io حتى يعمل العنوان المطبوع، والأصلح تصحيح العنوان نفسه حيث طُبع.",
    "alternative": "https://click-and-pick.vercel.app/catalog.html",
    "checked": {
     "date": "2026-12-31",
     "status": 0,
     "state": "dead"
-   }
+   },
+   "root_cause_original": "ISS-015: الصفحة غير موجودة في نشر Click & Pick الحالي (404 مؤكد 2026-12-29). الرابط المقصود: https://click-and-pick.vercel.app/sell-digital-products-no-reviews.html"
   },
   {
    "name": "AMMS Flagship Products — المنتجات الرائدة",

@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01 08:02 Cairo",
- "count": 46,
+ "generated": "2027-01-01 08:32 Cairo",
+ "count": 48,
  "entries": [
   {
    "date": "2026-12-28",
@@ -323,6 +323,20 @@
    "team": "Helpy / IT (AMMS Holding)",
    "what": "Directory correction: the eight Click & Pick deliverable rows were still marked blocked on the old 404. Checked today: every printed address on amssh4.github.io answers 200 and redirects to its page, and every real page on click-and-pick.vercel.app answers 200. Status is now live, the row keeps the history line that it was blocked until the redirect went in on 31 December, and the checked block is today's. Muse Invite, Facebook Mihrab, Grok CLI and LinkedIn were looked at and left alone: their notes are about deploy capacity, a platform suspension, a budget and a decision, not drift.",
    "proof": "Commit 'Click & Pick rows: blocked note corrected after the 31 Dec redirect' on amssh4/amms-feeds. Printed addresses checked live 2027-01-01 08:02 Cairo: samples, checklist, digital-product-listing-audit, etsy-listing-views-no-clicks, gumroad-product-page-conversion, payhip-store-marketing, pinterest-marketing-digital-products, sell-digital-products-no-reviews - all 200."
+  },
+  {
+   "date": "2027-01-01",
+   "time": "08:31",
+   "team": "Helpy / IT (AMMS Holding)",
+   "what": "Register note on the NPTE item, so the gap has a reason on record: the NPTE plan item was removed from the free reference page by decision on 31 December, because the product it pointed to had no downloadable file. That reason no longer holds. On 1 January the store delivered \"NPTE Study Plan: 12 Weeks on One Page (Free)\" as a completed download (Payhip order 2GZ2MNd4Gp, total US$0.00), so the file exists and the item can come back. Reinstating it is a decision, not an automatic step, and nothing on the page changes until someone takes that decision. Checked the same morning: no NPTE text on any of the twelve free reference listings (9flON, 1Z7H6, bNSaK, 2Up1L, zqN4L, 1wkmv, qKbJY, qrUE6, 5d7Vh, HYenB, VS6Pl, NuQLF).",
+   "proof": "Store pages read anonymous 1 Jan 2027 (login test: payhip.com/dashboard asked for a login); Payhip download notice 1 Jan 2027, order 2GZ2MNd4Gp. Commit: log.json: NPTE removal note, reason no longer holds"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "08:32",
+   "team": "Helpy / IT (AMMS Holding)",
+   "what": "Feed publishing state, written so a reader is never misled by a file that looks current: the build host lost its GitHub credential this morning when the environment was rebuilt, so nothing could be pushed from it after 08:02 today. These files are current as of 2027-01-01 08:02 Cairo. If this entry is more than a day old and no newer build entry sits above it, treat directory.json and linkcheck.json as of 1 January and no later. This entry was published through the GitHub web session, which is not a route the daily build can use.",
+   "proof": "Publish path: GitHub web upload to amssh4/amms-feeds, 1 Jan 2027. No token in the build environment; git push fails with no credential."
   }
  ]
 }

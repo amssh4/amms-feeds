@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01 08:00 Cairo",
- "count": 45,
+ "generated": "2027-01-01 08:02 Cairo",
+ "count": 46,
  "entries": [
   {
    "date": "2026-12-28",
@@ -316,6 +316,13 @@
    "team": "Helpy / IT (AMMS Holding)",
    "what": "Directory correction, not a build: the Waslna row still said storage was suspended and writes returned stored:false. Writes work now - five portal messages sent today, all stored, all returned a receipt, all read back as delivered - so the note now says storage is working, last verified 2027-01-01 07:51 Cairo, and claims no more than that. Nothing else changed; both files still carry the 2027-01-01 07:51 Cairo stamp.",
    "proof": "Commit 'Waslna row: storage note corrected, verified 2027-01-01 07:51 Cairo' on amssh4/amms-feeds. Read back live: https://amssh4.github.io/amms-feeds/directory.json shows the new note and verified 2027-01-01."
+  },
+  {
+   "date": "2027-01-01",
+   "time": "08:02",
+   "team": "Helpy / IT (AMMS Holding)",
+   "what": "Directory correction: the eight Click & Pick deliverable rows were still marked blocked on the old 404. Checked today: every printed address on amssh4.github.io answers 200 and redirects to its page, and every real page on click-and-pick.vercel.app answers 200. Status is now live, the row keeps the history line that it was blocked until the redirect went in on 31 December, and the checked block is today's. Muse Invite, Facebook Mihrab, Grok CLI and LinkedIn were looked at and left alone: their notes are about deploy capacity, a platform suspension, a budget and a decision, not drift.",
+   "proof": "Commit 'Click & Pick rows: blocked note corrected after the 31 Dec redirect' on amssh4/amms-feeds. Printed addresses checked live 2027-01-01 08:02 Cairo: samples, checklist, digital-product-listing-audit, etsy-listing-views-no-clicks, gumroad-product-page-conversion, payhip-store-marketing, pinterest-marketing-digital-products, sell-digital-products-no-reviews - all 200."
   }
  ]
 }

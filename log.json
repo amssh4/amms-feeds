@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01 07:54 Cairo",
- "count": 44,
+ "generated": "2027-01-01 08:00 Cairo",
+ "count": 45,
  "entries": [
   {
    "date": "2026-12-28",
@@ -309,6 +309,13 @@
    "team": "Helpy / IT (AMMS Holding)",
    "what": "Daily feed build, one run: 138 unique URLs checked live and signed out (120 live, 15 blocked, 3 dead), directory.json rebuilt with a checked block on all 177 entries and linkcheck.json rebuilt from the same run, same stamp 2027-01-01 07:51 Cairo. Criterion met: 138 unique URLs, 138 linkcheck rows, 0 missing, same stamp on both files. Privacy pass before commit: grep for personal mailbox markers found nothing, nothing to scrub. Change this run: redirects are followed (max 5), so a 301 to a live page counts live instead of dead; the three dead are a private repo that answers 404 signed out, a DNS site that timed out, and one redirect that never lands.",
    "proof": "Commit on amssh4/amms-feeds: 'Daily feed build 2027-01-01 07:51 Cairo — directory + linkcheck, one run one stamp'. Read back live after the commit: https://amssh4.github.io/amms-feeds/directory.json and /linkcheck.json both carry generated 2027-01-01 07:51 Cairo."
+  },
+  {
+   "date": "2027-01-01",
+   "time": "08:00",
+   "team": "Helpy / IT (AMMS Holding)",
+   "what": "Directory correction, not a build: the Waslna row still said storage was suspended and writes returned stored:false. Writes work now - five portal messages sent today, all stored, all returned a receipt, all read back as delivered - so the note now says storage is working, last verified 2027-01-01 07:51 Cairo, and claims no more than that. Nothing else changed; both files still carry the 2027-01-01 07:51 Cairo stamp.",
+   "proof": "Commit 'Waslna row: storage note corrected, verified 2027-01-01 07:51 Cairo' on amssh4/amms-feeds. Read back live: https://amssh4.github.io/amms-feeds/directory.json shows the new note and verified 2027-01-01."
   }
  ]
 }

@@ -1,839 +1,977 @@
 {
- "generated": "2026-12-31 07:39 Cairo",
+ "generated": "2027-01-01 07:51 Cairo",
  "checked": 138,
- "ok": 119,
+ "ok": 120,
  "blocked": 15,
- "dead": 4,
+ "dead": 3,
  "criterion": "every unique URL in directory.json has a row here, from the same build",
- "note": "Built in the same run as directory.json. ok=200 with a body, blocked=401/403/429, dead=404/410/5xx/timeout.",
+ "note": "Built in the same run as directory.json. Redirects followed (max 5); ok=2xx with a body, blocked=401/403/417/429, dead=404/410/5xx/timeout/no body.",
  "results": [
-  {
-   "url": "https://mdw-genz.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://mihrab-amms.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://bequem-amms.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://mihrab-amms.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://click-and-pick.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-holding.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://click-and-pick.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://otis-amms.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://mdw-genz.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://hg-lens.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://bequem-amms.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-holding.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://otis-amms.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://genz-products.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-flagship-products.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://genz-catalog.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://hg-lens.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-services.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://genz-calm-focus.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://genzsolutions.gumroad.com/l/nawpoo",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://genzsolutions.gumroad.com/l/voqpvw",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://genzsolutions.gumroad.com",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-services.vercel.app/samples.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://genzsolutions.gumroad.com/l/qcjxuyu",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://genzsolutions.gumroad.com/l/usjyn",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://genzsolutions.gumroad.com/l/hiaaae",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://genzsolutions.gumroad.com/l/tkkdyp",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://genzsolutions.gumroad.com/l/kbswpnx",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://genzsolutions.gumroad.com/l/hedtvq",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://payhip.com/GenSoluation/collection/life-and-home-printables",
-   "status": 403,
-   "ok": false,
-   "state": "blocked"
-  },
-  {
-   "url": "https://ko-fi.com/optisol",
-   "status": 403,
-   "ok": false,
-   "state": "blocked"
-  },
-  {
-   "url": "https://genzsolutions.gumroad.com/l/orhwam",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://payhip.com/GenSoluation",
-   "status": 403,
-   "ok": false,
-   "state": "blocked"
-  },
-  {
-   "url": "https://genzsolutions.gumroad.com/l/nhjnhy",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://genzsolutions.gumroad.com/l/gbqlghq",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://x.com/mihrably0",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://genzsolutions.gumroad.com/l/gadmtg",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://genzsolutions.gumroad.com/l/agrqpn",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://x.com/mihrably0/status/2136503775909077017",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.upwork.com/freelancers/~01f51df513562f02df",
-   "status": 403,
-   "ok": false,
-   "state": "blocked"
-  },
-  {
-   "url": "https://amms-free-tools.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.instagram.com/p/DhVHByNBMHC/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-employee-agents.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.instagram.com/genzsoulations00/",
-   "status": 429,
-   "ok": false,
-   "state": "blocked"
-  },
-  {
-   "url": "https://amms-automation-evidence-amms6.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://app.notion.com/p/440109037b7e81dab9e8e3b645de7c51?pvs=204",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-org-chart.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://physioplaybook.wordpress.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-backend-amms6.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://app.asana.com/1/1221190105820794/project/1221826889185582",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://github.com/amssh4/amms-agents",
-   "status": 404,
-   "ok": false,
-   "state": "dead"
-  },
-  {
-   "url": "https://outlook.live.com/mail/",
-   "status": 417,
-   "ok": false,
-   "state": "dead"
-  },
-  {
-   "url": "https://t.me/genz_coordination_bot",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://crosswalk.to/me#cw=ammsagents",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://ahmeds-newsletter-da23b4.beehiiv.com/p/why-good-listings-don-t-sell-the-3-leaks-we-check-first",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://ahmeds-newsletter-da23b4.beehiiv.com/subscribe",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://zapier.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://zapier.com/workflow/01a2ae1a-269e-78c3-b931-bba709bd308c",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.freelancer.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://zapier.com/workflow/01a2ae1a-4f66-7ef8-abc1-920201443eae",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://zapier.com/workflow/01a2a7e1-53f5-70e6-9e65-b5f560451d38",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.notion.so/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://vercel.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.adobe.com/",
-   "status": 403,
-   "ok": false,
-   "state": "blocked"
-  },
-  {
-   "url": "https://gumroad.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.canva.com/",
-   "status": 403,
-   "ok": false,
-   "state": "blocked"
-  },
-  {
-   "url": "https://asana.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://github.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://linear.app/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.shopify.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://vidiq.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://mail.google.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.figma.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.beehiiv.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.klaviyo.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.cloudflare.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://ahrefs.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://lovable.dev/",
-   "status": 403,
-   "ok": false,
-   "state": "blocked"
-  },
-  {
-   "url": "https://replit.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.descript.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://woopsocial.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://runwayml.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.poptin.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://huggingface.co/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.make.com/en/register",
-   "status": 403,
-   "ok": false,
-   "state": "blocked"
-  },
-  {
-   "url": "https://mailfence.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://siteship.com/",
-   "status": 403,
-   "ok": false,
-   "state": "blocked"
-  },
-  {
-   "url": "https://higgsfield.ai/pricing",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.perplexity.ai/",
-   "status": 403,
-   "ok": false,
-   "state": "blocked"
-  },
-  {
-   "url": "https://elevenlabs.io/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://claude.ai/",
-   "status": 403,
-   "ok": false,
-   "state": "blocked"
-  },
-  {
-   "url": "https://chatgpt.com/codex",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://aws.amazon.com/free/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://buffer.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://todoist.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://chatgpt.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://click-and-pick.vercel.app/guide-aliexpress-budget-tools.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://windwind-amms.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://windwind-amms.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://revenue-radar-amms.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://revenue-radar-amms.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://kdp.amazon.com:443/en_US/publish",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://pixelo-amms.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://pixelo-amms.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://t.me/PallyAI_bot",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-lead-desk.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
   {
    "url": "https://affiliate-program.amazon.com/",
    "status": 200,
    "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-knowledge-registry.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-talent-workforce.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-lead-desk.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-talent-workforce.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-knowledge-registry.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-legal-compliance.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-legal-compliance.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-localization.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-procurement-tools.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-localization.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-procurement-tools.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.hubspot.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://moneyly-amms.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://amms-guides.vercel.app/invite.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://moneyly-amms.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://moneyly-amms.vercel.app/finance.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://luqman-consulting-institute.vercel.app/catalog.html",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://www.guru.com/",
-   "status": 403,
-   "ok": false,
-   "state": "blocked"
-  },
-  {
-   "url": "https://luqman-consulting-institute.vercel.app",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://app.hyv.me/waitlist?ref=8CPN24",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://portals.aliexpress.com/affiportals/web/portals.htm",
-   "status": 200,
-   "ok": true,
-   "state": "live"
+   "state": "live",
+   "redirects": 0
   },
   {
    "url": "https://affiliate-program.amazon.eg/",
    "status": 200,
    "ok": true,
-   "state": "live"
+   "state": "live",
+   "redirects": 0
   },
   {
-   "url": "https://www.fiverr.com/",
-   "status": 403,
-   "ok": false,
-   "state": "blocked"
+   "url": "https://ahmeds-newsletter-da23b4.beehiiv.com/p/why-good-listings-don-t-sell-the-3-leaks-we-check-first",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
   },
   {
-   "url": "https://dash.partnerstack.com/marketplace/network_application",
+   "url": "https://ahmeds-newsletter-da23b4.beehiiv.com/subscribe",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://ahrefs.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-automation-evidence-amms6.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-backend-amms6.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-employee-agents.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-flagship-products.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-free-tools.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-guides.vercel.app/invite.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-holding.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-holding.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-knowledge-registry.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-knowledge-registry.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-lead-desk.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-lead-desk.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-legal-compliance.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-legal-compliance.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-localization.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-localization.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-org-chart.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-procurement-tools.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-procurement-tools.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-services.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-services.vercel.app/samples.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-talent-workforce.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://amms-talent-workforce.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://app.asana.com/1/1221190105820794/project/1221826889185582",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 1
+  },
+  {
+   "url": "https://app.hyv.me/waitlist?ref=8CPN24",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://app.notion.com/p/440109037b7e81dab9e8e3b645de7c51?pvs=204",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://asana.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://aws.amazon.com/free/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://bequem-amms.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://bequem-amms.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://buffer.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://chatgpt.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://chatgpt.com/codex",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 1
+  },
+  {
+   "url": "https://claude.ai/",
    "status": 403,
    "ok": false,
-   "state": "blocked"
+   "state": "blocked",
+   "redirects": 0
+  },
+  {
+   "url": "https://click-and-pick.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://click-and-pick.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://click-and-pick.vercel.app/guide-aliexpress-budget-tools.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
   },
   {
    "url": "https://contra.com/how-it-works/independents",
    "status": 200,
    "ok": true,
-   "state": "live"
+   "state": "live",
+   "redirects": 0
   },
   {
-   "url": "https://waslna-amms.vercel.app",
+   "url": "https://crosswalk.to/me#cw=ammsagents",
    "status": 200,
    "ok": true,
-   "state": "live"
+   "state": "live",
+   "redirects": 0
   },
   {
-   "url": "https://mostaql.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://khamsat.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
-  },
-  {
-   "url": "https://kafiil.com/",
-   "status": 200,
-   "ok": true,
-   "state": "live"
+   "url": "https://dash.partnerstack.com/marketplace/network_application",
+   "status": 403,
+   "ok": false,
+   "state": "blocked",
+   "redirects": 0
   },
   {
    "url": "https://dnsdoctor.com/",
    "status": 0,
    "ok": false,
-   "state": "dead"
+   "state": "dead",
+   "redirects": 0
+  },
+  {
+   "url": "https://elevenlabs.io/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genz-calm-focus.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genz-catalog.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genz-products.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genzsolutions.gumroad.com",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genzsolutions.gumroad.com/l/agrqpn",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genzsolutions.gumroad.com/l/gadmtg",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genzsolutions.gumroad.com/l/gbqlghq",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genzsolutions.gumroad.com/l/hedtvq",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genzsolutions.gumroad.com/l/hiaaae",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genzsolutions.gumroad.com/l/kbswpnx",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genzsolutions.gumroad.com/l/nawpoo",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genzsolutions.gumroad.com/l/nhjnhy",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genzsolutions.gumroad.com/l/orhwam",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genzsolutions.gumroad.com/l/qcjxuyu",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genzsolutions.gumroad.com/l/tkkdyp",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genzsolutions.gumroad.com/l/usjyn",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://genzsolutions.gumroad.com/l/voqpvw",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://github.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://github.com/amssh4/amms-agents",
+   "status": 404,
+   "ok": false,
+   "state": "dead",
+   "redirects": 0
+  },
+  {
+   "url": "https://gumroad.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://hg-lens.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://hg-lens.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://higgsfield.ai/pricing",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://huggingface.co/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://kafiil.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://kdp.amazon.com:443/en_US/publish",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://khamsat.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://ko-fi.com/optisol",
+   "status": 403,
+   "ok": false,
+   "state": "blocked",
+   "redirects": 0
+  },
+  {
+   "url": "https://linear.app/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://lovable.dev/",
+   "status": 403,
+   "ok": false,
+   "state": "blocked",
+   "redirects": 0
+  },
+  {
+   "url": "https://luqman-consulting-institute.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://luqman-consulting-institute.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://mail.google.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 4
+  },
+  {
+   "url": "https://mailfence.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://mdw-genz.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://mdw-genz.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://mihrab-amms.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://mihrab-amms.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://moneyly-amms.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://moneyly-amms.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://moneyly-amms.vercel.app/finance.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://mostaql.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://otis-amms.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://otis-amms.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://outlook.live.com/mail/",
+   "status": 417,
+   "ok": false,
+   "state": "blocked",
+   "redirects": 0
+  },
+  {
+   "url": "https://payhip.com/GenSoluation",
+   "status": 403,
+   "ok": false,
+   "state": "blocked",
+   "redirects": 0
+  },
+  {
+   "url": "https://payhip.com/GenSoluation/collection/life-and-home-printables",
+   "status": 403,
+   "ok": false,
+   "state": "blocked",
+   "redirects": 0
+  },
+  {
+   "url": "https://physioplaybook.wordpress.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://pixelo-amms.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://pixelo-amms.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://portals.aliexpress.com/affiportals/web/portals.htm",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
   },
   {
    "url": "https://rankify.com/",
    "status": 301,
    "ok": false,
-   "state": "dead"
+   "state": "dead",
+   "redirects": 1
+  },
+  {
+   "url": "https://replit.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://revenue-radar-amms.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://revenue-radar-amms.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://runwayml.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 1
+  },
+  {
+   "url": "https://siteship.com/",
+   "status": 403,
+   "ok": false,
+   "state": "blocked",
+   "redirects": 1
+  },
+  {
+   "url": "https://t.me/PallyAI_bot",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://t.me/genz_coordination_bot",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://todoist.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 1
+  },
+  {
+   "url": "https://vercel.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://vidiq.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://waslna-amms.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://windwind-amms.vercel.app",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://windwind-amms.vercel.app/catalog.html",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://woopsocial.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.adobe.com/",
+   "status": 403,
+   "ok": false,
+   "state": "blocked",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.beehiiv.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.canva.com/",
+   "status": 403,
+   "ok": false,
+   "state": "blocked",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.cloudflare.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.descript.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.figma.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.fiverr.com/",
+   "status": 403,
+   "ok": false,
+   "state": "blocked",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.freelancer.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.guru.com/",
+   "status": 403,
+   "ok": false,
+   "state": "blocked",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.hubspot.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.instagram.com/genzsoulations00/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 1
+  },
+  {
+   "url": "https://www.instagram.com/p/DhVHByNBMHC/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.klaviyo.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.make.com/en/register",
+   "status": 403,
+   "ok": false,
+   "state": "blocked",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.notion.so/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 1
+  },
+  {
+   "url": "https://www.perplexity.ai/",
+   "status": 403,
+   "ok": false,
+   "state": "blocked",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.poptin.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.shopify.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://www.upwork.com/freelancers/~01f51df513562f02df",
+   "status": 403,
+   "ok": false,
+   "state": "blocked",
+   "redirects": 0
+  },
+  {
+   "url": "https://x.com/mihrably0",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://x.com/mihrably0/status/2136503775909077017",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://zapier.com/",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 0
+  },
+  {
+   "url": "https://zapier.com/workflow/01a2a7e1-53f5-70e6-9e65-b5f560451d38",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 2
+  },
+  {
+   "url": "https://zapier.com/workflow/01a2ae1a-269e-78c3-b931-bba709bd308c",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 2
+  },
+  {
+   "url": "https://zapier.com/workflow/01a2ae1a-4f66-7ef8-abc1-920201443eae",
+   "status": 200,
+   "ok": true,
+   "state": "live",
+   "redirects": 2
   }
  ]
 }

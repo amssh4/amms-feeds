@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-01 07:51 Cairo",
+ "generated": "2027-01-02 07:32 Cairo",
  "checked": 138,
- "ok": 120,
- "blocked": 15,
+ "ok": 119,
+ "blocked": 16,
  "dead": 3,
  "criterion": "every unique URL in directory.json has a row here, from the same build",
- "note": "Built in the same run as directory.json. Redirects followed (max 5); ok=2xx with a body, blocked=401/403/417/429, dead=404/410/5xx/timeout/no body.",
+ "note": "Built in the same run as directory.json. Signed out: no cookies, no session, one fresh request per URL. Redirects followed (max 5); ok=2xx with a body, blocked=401/403/417/429, dead=404/410/5xx/timeout/no body.",
  "results": [
   {
    "url": "https://affiliate-program.amazon.com/",
@@ -870,9 +870,9 @@
   },
   {
    "url": "https://www.instagram.com/genzsoulations00/",
-   "status": 200,
-   "ok": true,
-   "state": "live",
+   "status": 429,
+   "ok": false,
+   "state": "blocked",
    "redirects": 1
   },
   {
